@@ -1,0 +1,2 @@
+CRRC 19 buses: w100 0.369, b 1.17, R2 0.95, bins 8
+Golden Dragon 28 buses: w100 0.292, b 0.93, R2 0.67, bins 10

@@ -1,0 +1,25 @@
+make,difference,pairs,estimate,lo,hi
+CRRC,"complete, raw - recent count",pooled,0.0710768908443327,-0.10300221614565559,0.25210459053414547
+CRRC,"complete, raw - recent count",within origin,0.066875,-0.21104478266975635,0.3369297034558743
+CRRC,"complete, raw - logistic regression",pooled,0.09124240519589356,-0.04758376967418581,0.2480384616477191
+CRRC,"complete, raw - logistic regression",within origin,0.11125,-0.16163148517008497,0.3982025292698562
+CRRC,"censored, raw - recent count",pooled,0.06772470144563168,-0.10808630053940367,0.2513647374956609
+CRRC,"censored, raw - recent count",within origin,0.084375,-0.20279145148198038,0.36337344720496884
+CRRC,"censored, raw - logistic regression",pooled,0.08789021579719254,-0.03613778685453795,0.24275901947317385
+CRRC,"censored, raw - logistic regression",within origin,0.12875,-0.1592357926130126,0.4094440873317528
+CRRC,"censored, raw - complete, raw",pooled,-0.0033521893987010264,-0.06415067382337067,0.06184530964365309
+CRRC,"censored, raw - complete, raw",within origin,0.0175,-0.07955045586686707,0.1136871613952127
+CRRC,logistic regression - recent count,pooled,-0.020165514351560863,-0.17047269376325433,0.12185954467678042
+CRRC,logistic regression - recent count,within origin,-0.044375,-0.28083043871836977,0.15191510602473363
+Golden Dragon,"complete, raw - recent count",pooled,0.07239371929074984,-0.01069125497117422,0.15641065321934558
+Golden Dragon,"complete, raw - recent count",within origin,0.06221294363256785,-0.10187000110055075,0.22609561359422686
+Golden Dragon,"complete, raw - logistic regression",pooled,0.010879848628192999,-0.043831297301223655,0.06979657049618414
+Golden Dragon,"complete, raw - logistic regression",within origin,0.024008350730688934,-0.09602202467295863,0.15352750334367954
+Golden Dragon,"censored, raw - recent count",pooled,0.06695379497665334,-0.022582917999098652,0.15550972591513013
+Golden Dragon,"censored, raw - recent count",within origin,0.05010438413361169,-0.12412198994589321,0.2184805898335153
+Golden Dragon,"censored, raw - logistic regression",pooled,0.005439924314096499,-0.05149441117427871,0.06650667713834398
+Golden Dragon,"censored, raw - logistic regression",within origin,0.011899791231732777,-0.11313926921115654,0.14020729794431042
+Golden Dragon,"censored, raw - complete, raw",pooled,-0.005439924314096499,-0.022605743264163845,0.011494471195338588
+Golden Dragon,"censored, raw - complete, raw",within origin,-0.012108559498956159,-0.05564481470857118,0.035414019114447415
+Golden Dragon,logistic regression - recent count,pooled,0.06151387066255684,-0.005599233251826489,0.12191871232863018
+Golden Dragon,logistic regression - recent count,within origin,0.038204592901878914,-0.10101365639286115,0.15250265693269946

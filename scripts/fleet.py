@@ -1,18 +1,39 @@
 """Core functions: card chronology, waiting-time rule (2), downtime ratio (3), Weibull estimators, risk (4)-(5), reserve (6).
-Cards: CSV with columns bus, make, date (YYYY-MM-DD), odo_km, service (one of SERVICES), system, part, and optionally
+Cards: CSV with columns bus, make, date (YYYY-MM-DD), odo_km (reading as written, may be empty), service (one of SERVICES), system, part, and optionally
 no_driver (1 = the gap that ends at this row was a period without a driver).  Distances are in thousand km inside the models."""
 import numpy as np, pandas as pd
 from scipy.optimize import minimize
 from scipy.stats import binom, betabinom
 UNSCHED='unscheduled'
 
-def read_cards(path):
-    d=pd.read_csv(path,parse_dates=['date']); d['odo']=d.odo_km/1000.
+def distance(date,odo,C=6.):
+    """distance run (thousand km) at every row of one bus from odometer readings (km) that may be missing, misread or restarted.
+    Dynamic programming keeps the subset of visits with the most readings that is non-decreasing and implies at most 400 km a day + 1,500 km; a replaced odometer is
+    assumed where that saves more than C visits, and the distance is then continued at the mean daily mileage.  Other rows are interpolated in time and, after the last
+    accepted reading, extrapolated at that mileage.  Returns (distance, accepted)."""
+    date=pd.to_datetime(pd.Series(date)).reset_index(drop=True); odo=pd.Series(odo,dtype=float).reset_index(drop=True); d0=date.min(); day=(date-d0).dt.days.values
+    v=pd.DataFrame(dict(D=day,O=odo.values)); v=v[v.O>0].groupby(['D','O'],as_index=False).size().sort_values(['D','O']); D,O,W=v.D.values,v.O.values,v['size'].values.astype(float); n=len(v)
+    if n==0: return np.full(len(odo),np.nan),np.zeros(len(odo),bool)
+    best=W.copy(); prev=-np.ones(n,int); seg=np.zeros(n,int)
+    for i in range(1,n):
+        up=(O[i]>=O[:i])&(O[i]-O[:i]<=400*(D[i]-D[:i])+1500); g=np.where(up,best[:i]+W[i],np.where(D[i]>D[:i],best[:i]+W[i]-C,-1.)); k=int(np.argmax(g))
+        if g[k]>best[i]: best[i]=g[k]; prev[i]=k; seg[i]=0 if up[k] else 1
+    k=int(np.argmax(best)); keep=[]
+    while k>=0: keep.append(k); k=prev[k]
+    keep=keep[::-1]; kd,ko=D[keep],O[keep]; st=np.diff(ko); dd=np.diff(kd); new=seg[keep][1:]==1; rate=st[~new].sum()/max(dd[~new].sum(),1); st=np.where(new,rate*dd,st)
+    ko2=ko[0]+np.r_[0,np.cumsum(st)]; m=dict(zip(zip(kd,ko),ko2)); ok=np.array([(a,o) in m for a,o in zip(day,odo)])
+    x=np.array([m[(a,o)] if t else np.interp(a,kd,ko2)+rate*max(a-kd[-1],0) for a,o,t in zip(day,odo,ok)]); return x/1000,ok
+
+def add_distance(d):
+    """d: raw rows; adds odo = distance run in thousand km, computed from these rows only"""
+    out=[]
+    for _,g in d.groupby('bus',sort=False): g=g.copy(); g['odo'],g['odo_ok']=distance(g.date,g.odo_km); out.append(g)
+    return pd.concat(out).sort_values(['bus','date','odo'],kind='stable').reset_index(drop=True)
+
+def read_cards(path,clean=True):
+    d=pd.read_csv(path,parse_dates=['date'],keep_default_na=False,na_values={'odo_km':['']}); d['odo_km']=pd.to_numeric(d.odo_km,errors='coerce'); d=d[d.service!='tyre']
     if 'no_driver' not in d: d['no_driver']=0
-    d=d.sort_values(['bus','date','odo'],kind='stable').reset_index(drop=True)
-    back=d.groupby('bus').odo.diff()<0
-    if back.any(): print(f'warning: {int(back.sum())} rows with a falling odometer are dropped'); d=d[~back].reset_index(drop=True)
-    return d
+    d=d.sort_values(['bus','date','odo_km'],kind='stable').reset_index(drop=True); return add_distance(d) if clean else d
 
 def days(d):
     """one row per bus and day (several card rows of one day are one workshop visit)"""
@@ -27,12 +48,11 @@ def waiting(v,ratio=.5,dmin=2,dmax=45):
     x['w']=np.where(ok,x.dt-x.dl/x.lmed,0.); return x
 
 def downtime(cards,**k):
-    """Waiting share and blocking ratio q.  Every workshop day counts as one downtime day and an inferred waiting time is added
-    to the visit that ends the gap: D = 1 + w.  Gaps are intervals between consecutive visits of one bus, so they cannot overlap,
-    and a calendar day is counted at most once.  q = sum(max(D-1,0))/sum(T)."""
-    v=days(cards); x=waiting(v,**k); T=v.groupby('bus').date.agg(lambda s:(s.max()-s.min()).days+1).sum()
-    vis=v.merge(cards[cards.service==UNSCHED][['bus','date']].drop_duplicates(),on=['bus','date']); w=x.w.sum()
-    return dict(waiting_days=w,waiting_share=w/(w+len(vis)),q=w/T,intervals=int((x.w>0).sum()),visits=len(vis))
+    """Downtime of a visit: the workshop day plus the waiting time of the gap that ends at it, D = 1 + w.  Gaps lie between consecutive visits of one bus, so they cannot
+    overlap and a calendar day is counted at most once.
+    waiting_share: waiting days before unscheduled repairs / (these + repair days).   q = sum(max(D-1,0)) over all visits / observed calendar days, equation (3)."""
+    v=days(cards); x=waiting(v,**k); T=v.groupby('bus').date.agg(lambda s:(s.max()-s.min()).days+1).sum(); r=cards[cards.service==UNSCHED][['bus','date']].drop_duplicates()
+    y=x.merge(r,on=['bus','date']); wr=y.w.sum(); return dict(waiting_share=wr/(wr+len(r)),q=x.w.sum()/T,waiting_days_repairs=wr,repair_days=len(r),within_one_day=1-(y.w>1).sum()/len(r),gaps=int((x.w>0).sum()))
 
 # ---------------------------------------------------------------- Weibull estimators
 def lives(cards,part,end_odo):
