@@ -1,0 +1,31 @@
+{
+  "title": "AvtoPark Prognoz: evaluation scripts for bus-fleet failure risk and reserve sizing",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Khakimov, Shavkat",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Negmatov, Navruz",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Abdirakhmonov, Shonazar",
+      "affiliation": "Transport Department of Kashkadarya Region"
+    }
+  ],
+  "keywords": [
+    "bus fleet",
+    "predictive maintenance",
+    "Weibull analysis",
+    "censoring",
+    "reserve fleet",
+    "decision-support system"
+  ],
+  "description": "Scripts of the paper \"From Paper Repair Cards to Daily Decisions: A Decision-Support System for Failure-Risk Forecasting and Reserve Sizing of Urban Bus Fleets\" (ICAIIT 15(2)): rolling-origin evaluation, censored Weibull estimation, logistic-regression baseline, sensitivity of the waiting-time rule and of the reserve size. The included card file is synthetic; real repair cards are not part of this record."
+}

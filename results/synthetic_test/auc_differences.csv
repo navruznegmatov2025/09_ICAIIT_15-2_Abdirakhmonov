@@ -1,0 +1,9 @@
+make,difference,lo,hi
+SYN-A,"complete, raw - recent count",-0.08087535302375083,0.10139378884386988
+SYN-A,"censored, calibrated - recent count",-0.06781325952139433,0.10387856515078525
+SYN-A,"censored, calibrated - logistic regression",-0.08608176071970733,0.01813524983238335
+SYN-A,"censored, calibrated - complete, calibrated",-0.01617063350373586,0.018877866266646077
+SYN-B,"complete, raw - recent count",-0.2674628948991585,0.15705352341840392
+SYN-B,"censored, calibrated - recent count",-0.17219650088296193,0.1903708756723831
+SYN-B,"censored, calibrated - logistic regression",-0.14914287495184395,0.10912900182870865
+SYN-B,"censored, calibrated - complete, calibrated",-0.016665746998334573,0.0760537524131274

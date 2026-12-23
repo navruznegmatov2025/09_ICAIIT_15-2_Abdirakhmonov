@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this archived record."
+title: "AvtoPark Prognoz: evaluation scripts for bus-fleet failure risk and reserve sizing"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: "Khakimov"
+    given-names: "Shavkat"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Negmatov"
+    given-names: "Navruz"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Abdirakhmonov"
+    given-names: "Shonazar"
+    affiliation: "Transport Department of Kashkadarya Region"

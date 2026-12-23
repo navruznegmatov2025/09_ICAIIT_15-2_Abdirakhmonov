@@ -1,0 +1,2420 @@
+bus,make,date,odo_km,service,system,part,no_driver
+SYN-A-01,SYN-A,2021-11-05,66139,TO-1,,,0
+SYN-A-01,SYN-A,2021-11-08,66390,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2022-03-19,76149,TO-1,,,0
+SYN-A-01,SYN-A,2022-04-04,77442,unscheduled,,door valve,0
+SYN-A-01,SYN-A,2022-04-17,78498,unscheduled,,V-belt,0
+SYN-A-01,SYN-A,2022-07-23,86229,TO-1,,,0
+SYN-A-01,SYN-A,2022-08-04,87121,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2022-08-12,87691,unscheduled,,brake pads,0
+SYN-A-01,SYN-A,2022-12-05,95954,unscheduled,,water pump,0
+SYN-A-01,SYN-A,2022-12-09,96300,TO-1,,,0
+SYN-A-01,SYN-A,2023-01-02,96602,unscheduled,,release bearing,0
+SYN-A-01,SYN-A,2023-02-09,99638,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2023-03-18,102365,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2023-05-15,106105,unscheduled,,brake pads,0
+SYN-A-01,SYN-A,2023-05-19,106358,TO-1,,,0
+SYN-A-01,SYN-A,2023-07-07,110147,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2023-09-02,113957,unscheduled,,V-belt,0
+SYN-A-01,SYN-A,2023-09-10,114490,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2023-10-07,116442,TO-1,,,0
+SYN-A-01,SYN-A,2024-02-12,125967,unscheduled,,door valve,0
+SYN-A-01,SYN-A,2024-02-20,126521,TO-1,,,0
+SYN-A-01,SYN-A,2024-03-11,127864,unscheduled,,brake pads,0
+SYN-A-01,SYN-A,2024-05-23,133143,unscheduled,,V-belt,0
+SYN-A-01,SYN-A,2024-06-07,134388,unscheduled,,water pump,0
+SYN-A-01,SYN-A,2024-07-04,136570,TO-1,,,0
+SYN-A-01,SYN-A,2024-07-13,137175,unscheduled,,release bearing,0
+SYN-A-01,SYN-A,2024-09-21,142657,unscheduled,,V-belt,0
+SYN-A-01,SYN-A,2024-11-14,146651,TO-1,,,0
+SYN-A-01,SYN-A,2024-11-17,146975,unscheduled,,alternator,0
+SYN-A-01,SYN-A,2024-11-18,147066,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2024-11-23,147460,unscheduled,,door valve,0
+SYN-A-01,SYN-A,2025-01-11,150982,unscheduled,,release bearing,0
+SYN-A-01,SYN-A,2025-01-26,151854,unscheduled,,brake pads,0
+SYN-A-01,SYN-A,2025-04-05,156477,unscheduled,,V-belt,0
+SYN-A-01,SYN-A,2025-04-08,156717,TO-1,,,0
+SYN-A-01,SYN-A,2025-04-20,157522,unscheduled,,spring leaf,0
+SYN-A-01,SYN-A,2025-05-18,159632,unscheduled,,door valve,0
+SYN-A-02,SYN-A,2021-11-23,103272,TO-1,,,0
+SYN-A-02,SYN-A,2021-11-24,103406,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2021-12-05,104146,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2021-12-09,104228,unscheduled,,water pump,0
+SYN-A-02,SYN-A,2022-02-14,108625,unscheduled,,door valve,0
+SYN-A-02,SYN-A,2022-03-10,110241,unscheduled,,release bearing,0
+SYN-A-02,SYN-A,2022-03-11,110320,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-04-21,112923,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-04-27,113321,TO-1,,,0
+SYN-A-02,SYN-A,2022-05-24,115300,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-06-05,115884,unscheduled,,door valve,0
+SYN-A-02,SYN-A,2022-06-21,116855,unscheduled,,door valve,0
+SYN-A-02,SYN-A,2022-06-29,117466,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-09-13,122711,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2022-09-23,123327,TO-1,,,0
+SYN-A-02,SYN-A,2022-09-24,123391,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-09-30,123823,unscheduled,,alternator,0
+SYN-A-02,SYN-A,2022-10-11,124477,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-11-01,124976,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2022-12-05,127439,unscheduled,,V-belt,0
+SYN-A-02,SYN-A,2023-01-04,129466,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2023-02-20,132881,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2023-02-27,133349,TO-1,,,0
+SYN-A-02,SYN-A,2023-03-02,133522,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2023-04-18,136876,unscheduled,,V-belt,0
+SYN-A-02,SYN-A,2023-05-21,139383,unscheduled,,V-belt,0
+SYN-A-02,SYN-A,2023-05-22,139436,unscheduled,,release bearing,0
+SYN-A-02,SYN-A,2023-07-07,142273,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2023-07-10,142462,unscheduled,,door valve,0
+SYN-A-02,SYN-A,2023-07-24,143372,TO-1,,,0
+SYN-A-02,SYN-A,2023-11-09,150664,unscheduled,,release bearing,0
+SYN-A-02,SYN-A,2023-12-19,153392,TO-1,,,0
+SYN-A-02,SYN-A,2024-01-30,156177,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2024-01-31,156268,unscheduled,,alternator,0
+SYN-A-02,SYN-A,2024-02-14,157357,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2024-03-15,159203,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2024-04-01,160365,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2024-04-06,160414,unscheduled,,V-belt,0
+SYN-A-02,SYN-A,2024-05-22,163420,TO-1,,,0
+SYN-A-02,SYN-A,2024-07-12,167041,unscheduled,,release bearing,0
+SYN-A-02,SYN-A,2024-08-17,169435,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2024-08-31,170339,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2024-09-13,171246,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2024-10-10,172917,unscheduled,,water pump,0
+SYN-A-02,SYN-A,2024-10-17,173493,TO-1,,,0
+SYN-A-02,SYN-A,2024-12-19,177984,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2025-01-23,179992,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2025-03-14,183506,TO-1,,,0
+SYN-A-02,SYN-A,2025-03-30,184512,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2025-04-17,185661,unscheduled,,alternator,0
+SYN-A-02,SYN-A,2025-05-03,186868,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2025-05-24,188261,unscheduled,,spring leaf,0
+SYN-A-02,SYN-A,2025-06-14,189350,unscheduled,,release bearing,0
+SYN-A-02,SYN-A,2025-06-24,190066,unscheduled,,brake pads,0
+SYN-A-02,SYN-A,2025-06-30,190119,unscheduled,,V-belt,0
+SYN-A-03,SYN-A,2021-11-15,111637,TO-1,,,0
+SYN-A-03,SYN-A,2021-12-02,113461,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2021-12-14,114671,unscheduled,,release bearing,0
+SYN-A-03,SYN-A,2021-12-17,115046,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-02-23,120633,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-03-05,121670,TO-1,,,0
+SYN-A-03,SYN-A,2022-03-15,122601,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-04-20,125346,unscheduled,,brake pads,0
+SYN-A-03,SYN-A,2022-06-12,131489,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-06-14,131731,TO-1,,,0
+SYN-A-03,SYN-A,2022-08-21,138486,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-09-21,141784,TO-1,,,0
+SYN-A-03,SYN-A,2022-09-27,142410,unscheduled,,water pump,0
+SYN-A-03,SYN-A,2022-09-30,142843,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-11-19,148832,unscheduled,,brake pads,0
+SYN-A-03,SYN-A,2022-11-25,149555,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2022-12-15,151830,TO-1,,,0
+SYN-A-03,SYN-A,2023-01-13,155299,unscheduled,,V-belt,0
+SYN-A-03,SYN-A,2023-02-09,158309,unscheduled,,release bearing,0
+SYN-A-03,SYN-A,2023-02-21,159716,unscheduled,,door valve,0
+SYN-A-03,SYN-A,2023-03-01,160836,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2023-03-09,161848,unscheduled,,water pump,0
+SYN-A-03,SYN-A,2023-03-09,161848,TO-1,,,0
+SYN-A-03,SYN-A,2023-03-16,162615,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2023-06-12,171886,TO-1,,,0
+SYN-A-03,SYN-A,2023-06-19,172692,unscheduled,,brake pads,0
+SYN-A-03,SYN-A,2023-06-25,173325,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2023-07-06,174515,unscheduled,,door valve,0
+SYN-A-03,SYN-A,2023-09-11,181944,TO-1,,,0
+SYN-A-03,SYN-A,2023-09-22,183232,unscheduled,,release bearing,0
+SYN-A-03,SYN-A,2023-09-26,183641,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2023-10-06,184799,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2023-11-26,190576,unscheduled,,water pump,0
+SYN-A-03,SYN-A,2023-12-10,192017,TO-1,,,0
+SYN-A-03,SYN-A,2023-12-16,192625,unscheduled,,brake pads,0
+SYN-A-03,SYN-A,2023-12-20,193105,unscheduled,,alternator,0
+SYN-A-03,SYN-A,2024-01-28,197782,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2024-02-15,199828,unscheduled,,V-belt,0
+SYN-A-03,SYN-A,2024-02-27,200557,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2024-03-13,202045,TO-1,,,0
+SYN-A-03,SYN-A,2024-03-27,203276,unscheduled,,brake pads,0
+SYN-A-03,SYN-A,2024-04-05,203693,unscheduled,,release bearing,0
+SYN-A-03,SYN-A,2024-06-13,211356,unscheduled,,door valve,0
+SYN-A-03,SYN-A,2024-06-21,212084,TO-1,,,0
+SYN-A-03,SYN-A,2024-07-25,215825,unscheduled,,alternator,0
+SYN-A-03,SYN-A,2024-09-24,222176,TO-1,,,0
+SYN-A-03,SYN-A,2024-10-13,223859,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2024-10-14,224005,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2024-10-17,224315,unscheduled,,spring leaf,0
+SYN-A-03,SYN-A,2024-10-29,225409,unscheduled,,V-belt,0
+SYN-A-03,SYN-A,2024-11-04,225954,unscheduled,,alternator,0
+SYN-A-03,SYN-A,2024-11-10,226517,unscheduled,,release bearing,0
+SYN-A-03,SYN-A,2024-12-15,230027,unscheduled,,V-belt,0
+SYN-A-03,SYN-A,2025-01-06,232244,TO-1,,,0
+SYN-A-03,SYN-A,2025-02-27,237481,unscheduled,,brake pads,0
+SYN-A-03,SYN-A,2025-04-15,242303,TO-1,,,0
+SYN-A-03,SYN-A,2025-06-21,249876,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2021-11-21,114434,TO-1,,,0
+SYN-A-04,SYN-A,2021-12-18,118242,unscheduled,,alternator,0
+SYN-A-04,SYN-A,2021-12-30,118746,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2022-01-10,119183,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2022-01-25,120640,unscheduled,,door valve,0
+SYN-A-04,SYN-A,2022-02-22,124534,TO-1,,,0
+SYN-A-04,SYN-A,2022-02-28,125214,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2022-03-03,125596,unscheduled,,door valve,0
+SYN-A-04,SYN-A,2022-03-15,127378,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2022-03-19,127974,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2022-05-12,134308,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2022-05-14,134623,TO-1,,,0
+SYN-A-04,SYN-A,2022-06-08,138450,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2022-07-22,144323,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2022-07-26,144650,TO-1,,,0
+SYN-A-04,SYN-A,2022-09-19,152298,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2022-10-01,153696,unscheduled,,door valve,0
+SYN-A-04,SYN-A,2022-10-06,154397,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2022-10-08,154671,TO-1,,,0
+SYN-A-04,SYN-A,2022-12-12,163852,unscheduled,,water pump,0
+SYN-A-04,SYN-A,2022-12-19,164671,TO-1,,,0
+SYN-A-04,SYN-A,2023-01-07,166952,unscheduled,,door valve,0
+SYN-A-04,SYN-A,2023-01-18,167872,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2023-03-15,173958,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2023-03-20,174496,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2023-03-22,174794,TO-1,,,0
+SYN-A-04,SYN-A,2023-04-25,179238,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2023-05-29,183771,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2023-06-09,184927,TO-1,,,0
+SYN-A-04,SYN-A,2023-06-16,185648,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2023-08-16,193533,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2023-08-19,194103,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2023-08-22,194678,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2023-08-25,195036,TO-1,,,0
+SYN-A-04,SYN-A,2023-09-26,199432,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2023-11-06,205116,TO-1,,,0
+SYN-A-04,SYN-A,2023-12-28,211990,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-01-19,215165,TO-1,,,0
+SYN-A-04,SYN-A,2024-01-20,215319,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-01-24,215913,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-01-28,216457,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2024-02-02,217013,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2024-02-25,219811,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2024-02-25,219811,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-03-25,222904,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2024-04-10,225225,TO-1,,,0
+SYN-A-04,SYN-A,2024-04-22,226974,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2024-04-23,227107,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-05-07,228081,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-06-18,233301,unscheduled,,door valve,0
+SYN-A-04,SYN-A,2024-07-12,235419,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-07-12,235419,TO-1,,,0
+SYN-A-04,SYN-A,2024-07-24,236534,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-08-12,238567,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-08-22,240296,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-10-04,245439,TO-1,,,0
+SYN-A-04,SYN-A,2024-10-06,245673,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2024-10-12,246353,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-11-04,249510,unscheduled,,alternator,0
+SYN-A-04,SYN-A,2024-11-22,252374,unscheduled,,V-belt,0
+SYN-A-04,SYN-A,2024-11-23,252515,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2024-12-17,255480,TO-1,,,0
+SYN-A-04,SYN-A,2024-12-21,256149,unscheduled,,door valve,0
+SYN-A-04,SYN-A,2024-12-28,257320,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2025-01-08,258085,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2025-01-09,258349,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2025-02-27,265593,TO-1,,,0
+SYN-A-04,SYN-A,2025-03-04,266332,unscheduled,,release bearing,0
+SYN-A-04,SYN-A,2025-04-05,270544,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2025-04-20,272798,unscheduled,,brake pads,0
+SYN-A-04,SYN-A,2025-05-08,275628,TO-1,,,0
+SYN-A-04,SYN-A,2025-05-27,278482,unscheduled,,spring leaf,0
+SYN-A-04,SYN-A,2025-06-27,282319,unscheduled,,V-belt,0
+SYN-A-05,SYN-A,2021-12-30,93520,TO-1,,,0
+SYN-A-05,SYN-A,2022-01-03,94051,unscheduled,,release bearing,0
+SYN-A-05,SYN-A,2022-01-10,94157,unscheduled,,door valve,0
+SYN-A-05,SYN-A,2022-02-15,98513,unscheduled,,brake pads,0
+SYN-A-05,SYN-A,2022-03-29,103531,TO-1,,,0
+SYN-A-05,SYN-A,2022-04-16,105554,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2022-05-09,108560,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2022-05-21,109740,unscheduled,,V-belt,0
+SYN-A-05,SYN-A,2022-06-23,113532,TO-1,,,0
+SYN-A-05,SYN-A,2022-08-14,118160,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2022-08-21,119193,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2022-09-13,122176,unscheduled,,V-belt,0
+SYN-A-05,SYN-A,2022-09-24,123693,TO-1,,,0
+SYN-A-05,SYN-A,2022-10-20,126563,unscheduled,,release bearing,0
+SYN-A-05,SYN-A,2022-11-28,131697,unscheduled,,brake pads,0
+SYN-A-05,SYN-A,2022-12-14,133788,TO-1,,,0
+SYN-A-05,SYN-A,2022-12-15,133926,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2023-02-25,141580,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2023-03-19,143828,TO-1,,,0
+SYN-A-05,SYN-A,2023-06-15,153902,TO-1,,,0
+SYN-A-05,SYN-A,2023-06-27,154822,unscheduled,,brake pads,0
+SYN-A-05,SYN-A,2023-08-09,159828,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2023-08-25,159964,unscheduled,,release bearing,0
+SYN-A-05,SYN-A,2023-09-05,161201,unscheduled,,door valve,0
+SYN-A-05,SYN-A,2023-09-06,161287,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2023-09-28,163905,TO-1,,,0
+SYN-A-05,SYN-A,2023-10-09,165172,unscheduled,,door valve,0
+SYN-A-05,SYN-A,2023-10-24,167088,unscheduled,,V-belt,0
+SYN-A-05,SYN-A,2023-11-11,169332,unscheduled,,alternator,0
+SYN-A-05,SYN-A,2023-12-03,171891,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2023-12-21,173963,TO-1,,,0
+SYN-A-05,SYN-A,2024-03-08,182933,unscheduled,,brake pads,0
+SYN-A-05,SYN-A,2024-03-18,184015,TO-1,,,0
+SYN-A-05,SYN-A,2024-04-02,185586,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2024-05-17,190564,unscheduled,,V-belt,0
+SYN-A-05,SYN-A,2024-05-30,191865,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2024-06-16,194165,TO-1,,,0
+SYN-A-05,SYN-A,2024-06-26,194404,unscheduled,,V-belt,0
+SYN-A-05,SYN-A,2024-08-08,199508,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2024-08-10,199777,unscheduled,,water pump,0
+SYN-A-05,SYN-A,2024-09-21,204223,TO-1,,,0
+SYN-A-05,SYN-A,2024-10-16,206848,unscheduled,,brake pads,0
+SYN-A-05,SYN-A,2024-11-07,209664,unscheduled,,release bearing,0
+SYN-A-05,SYN-A,2024-12-15,214340,TO-1,,,0
+SYN-A-05,SYN-A,2025-01-15,218009,unscheduled,,spring leaf,0
+SYN-A-05,SYN-A,2025-03-12,224432,TO-1,,,0
+SYN-A-05,SYN-A,2025-06-06,234448,TO-1,,,0
+SYN-A-05,SYN-A,2025-06-20,235811,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2021-12-23,47526,TO-1,,,0
+SYN-A-06,SYN-A,2021-12-26,47982,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-01-25,52412,unscheduled,,door valve,0
+SYN-A-06,SYN-A,2022-01-28,52936,unscheduled,,release bearing,0
+SYN-A-06,SYN-A,2022-03-01,57470,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-03-02,57655,TO-1,,,0
+SYN-A-06,SYN-A,2022-03-06,58234,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-03-12,59159,unscheduled,,alternator,0
+SYN-A-06,SYN-A,2022-03-20,59787,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2022-04-22,64405,unscheduled,,water pump,0
+SYN-A-06,SYN-A,2022-05-07,66763,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-05-21,67529,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2022-05-22,67661,TO-1,,,0
+SYN-A-06,SYN-A,2022-06-07,69612,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-06-24,70828,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2022-06-29,71391,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-08-18,77735,TO-1,,,0
+SYN-A-06,SYN-A,2022-08-25,78582,unscheduled,,water pump,0
+SYN-A-06,SYN-A,2022-09-10,80109,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-10-03,81925,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-10-04,82090,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2022-11-16,87761,TO-1,,,0
+SYN-A-06,SYN-A,2022-11-23,88526,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2022-12-22,92165,unscheduled,,release bearing,0
+SYN-A-06,SYN-A,2023-01-14,95459,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-01-28,97313,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2023-02-01,97901,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2023-02-01,97901,TO-1,,,0
+SYN-A-06,SYN-A,2023-04-08,106852,unscheduled,,door valve,0
+SYN-A-06,SYN-A,2023-04-15,106987,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2023-04-18,107403,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2023-04-22,107951,TO-1,,,0
+SYN-A-06,SYN-A,2023-05-22,112267,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-07-13,117869,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-07-14,118011,TO-1,,,0
+SYN-A-06,SYN-A,2023-07-27,119496,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-08-15,121827,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-09-01,124227,unscheduled,,alternator,0
+SYN-A-06,SYN-A,2023-09-11,125787,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2023-09-21,127211,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2023-09-29,128095,TO-1,,,0
+SYN-A-06,SYN-A,2023-10-27,131208,unscheduled,,water pump,0
+SYN-A-06,SYN-A,2023-11-18,133717,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-11-24,134580,unscheduled,,release bearing,0
+SYN-A-06,SYN-A,2023-12-18,138104,TO-1,,,0
+SYN-A-06,SYN-A,2023-12-24,138942,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2023-12-29,139055,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-01-20,142021,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2024-01-26,142207,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-02-23,145189,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2024-03-05,146336,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-03-18,148179,TO-1,,,0
+SYN-A-06,SYN-A,2024-03-28,149737,unscheduled,,water pump,0
+SYN-A-06,SYN-A,2024-03-29,149946,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-05-11,155060,unscheduled,,release bearing,0
+SYN-A-06,SYN-A,2024-05-16,155186,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2024-06-01,157109,unscheduled,,door valve,0
+SYN-A-06,SYN-A,2024-06-09,158183,TO-1,,,0
+SYN-A-06,SYN-A,2024-07-14,163324,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-07-21,164353,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2024-08-06,164999,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-08-10,165646,unscheduled,,V-belt,0
+SYN-A-06,SYN-A,2024-08-21,167161,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-08-30,168266,TO-1,,,0
+SYN-A-06,SYN-A,2024-10-02,172097,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-11-17,178347,TO-1,,,0
+SYN-A-06,SYN-A,2024-11-22,178955,unscheduled,,release bearing,0
+SYN-A-06,SYN-A,2024-11-25,179380,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2024-11-28,179870,unscheduled,,water pump,0
+SYN-A-06,SYN-A,2024-12-12,181803,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2025-01-01,183862,unscheduled,,door valve,0
+SYN-A-06,SYN-A,2025-01-10,185047,unscheduled,,alternator,0
+SYN-A-06,SYN-A,2025-02-02,188370,TO-1,,,0
+SYN-A-06,SYN-A,2025-02-18,189441,unscheduled,,brake pads,0
+SYN-A-06,SYN-A,2025-03-05,191526,unscheduled,,alternator,0
+SYN-A-06,SYN-A,2025-04-15,196272,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2025-04-18,196772,unscheduled,,water pump,0
+SYN-A-06,SYN-A,2025-05-01,198455,TO-1,,,0
+SYN-A-06,SYN-A,2025-06-01,202398,unscheduled,,spring leaf,0
+SYN-A-06,SYN-A,2025-06-09,203648,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2021-11-24,99267,TO-1,,,0
+SYN-A-07,SYN-A,2021-12-19,101600,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2022-01-18,103010,unscheduled,,release bearing,0
+SYN-A-07,SYN-A,2022-02-23,106542,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2022-02-25,106720,unscheduled,,V-belt,0
+SYN-A-07,SYN-A,2022-03-23,109276,TO-1,,,0
+SYN-A-07,SYN-A,2022-06-20,117062,unscheduled,,alternator,0
+SYN-A-07,SYN-A,2022-07-15,119313,TO-1,,,0
+SYN-A-07,SYN-A,2022-07-30,120425,unscheduled,,release bearing,0
+SYN-A-07,SYN-A,2022-08-08,121326,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2022-09-15,124121,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2022-10-28,128104,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2022-10-30,128295,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2022-11-11,129329,TO-1,,,0
+SYN-A-07,SYN-A,2022-12-08,131554,unscheduled,,V-belt,0
+SYN-A-07,SYN-A,2023-01-30,136547,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2023-03-03,139372,TO-1,,,0
+SYN-A-07,SYN-A,2023-03-13,140373,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2023-03-28,141972,unscheduled,,release bearing,0
+SYN-A-07,SYN-A,2023-03-29,142078,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2023-04-08,142766,unscheduled,,water pump,0
+SYN-A-07,SYN-A,2023-04-28,144335,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2023-06-20,149385,TO-1,,,0
+SYN-A-07,SYN-A,2023-09-28,159101,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2023-10-01,159396,TO-1,,,0
+SYN-A-07,SYN-A,2023-10-23,161348,unscheduled,,V-belt,0
+SYN-A-07,SYN-A,2023-11-15,163635,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2023-12-21,167075,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2024-01-15,169442,TO-1,,,0
+SYN-A-07,SYN-A,2024-01-30,170856,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2024-02-25,173227,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2024-03-23,175617,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2024-04-19,178075,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2024-05-02,179461,TO-1,,,0
+SYN-A-07,SYN-A,2024-06-26,184381,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2024-07-04,185017,unscheduled,,release bearing,0
+SYN-A-07,SYN-A,2024-07-20,186659,unscheduled,,alternator,0
+SYN-A-07,SYN-A,2024-07-28,187453,unscheduled,,spring leaf,0
+SYN-A-07,SYN-A,2024-08-19,189525,TO-1,,,0
+SYN-A-07,SYN-A,2024-09-23,192959,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2024-11-10,196722,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2024-12-11,199546,TO-1,,,0
+SYN-A-07,SYN-A,2025-01-09,202127,unscheduled,,release bearing,0
+SYN-A-07,SYN-A,2025-01-17,203052,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2025-03-20,209159,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2025-03-24,209638,TO-1,,,0
+SYN-A-07,SYN-A,2025-05-05,213714,unscheduled,,V-belt,0
+SYN-A-07,SYN-A,2025-06-17,217492,unscheduled,,release bearing,0
+SYN-A-07,SYN-A,2025-06-22,217997,unscheduled,,door valve,0
+SYN-A-07,SYN-A,2025-06-26,218441,unscheduled,,brake pads,0
+SYN-A-07,SYN-A,2025-06-27,218530,unscheduled,,door valve,0
+SYN-A-08,SYN-A,2021-12-06,68504,TO-1,,,0
+SYN-A-08,SYN-A,2021-12-07,68585,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2021-12-08,68739,unscheduled,,door valve,0
+SYN-A-08,SYN-A,2021-12-19,69739,unscheduled,,door valve,0
+SYN-A-08,SYN-A,2021-12-29,70733,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2022-01-13,72711,unscheduled,,water pump,0
+SYN-A-08,SYN-A,2022-01-21,73752,unscheduled,,alternator,0
+SYN-A-08,SYN-A,2022-01-25,74213,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2022-02-19,77320,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2022-03-02,78070,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2022-03-06,78591,TO-1,,,0
+SYN-A-08,SYN-A,2022-04-02,82273,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2022-04-03,82382,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2022-05-23,88596,TO-1,,,0
+SYN-A-08,SYN-A,2022-06-07,90206,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2022-06-19,91753,unscheduled,,door valve,0
+SYN-A-08,SYN-A,2022-07-25,95653,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2022-07-27,95961,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2022-08-07,96891,unscheduled,,door valve,0
+SYN-A-08,SYN-A,2022-08-22,98747,TO-1,,,0
+SYN-A-08,SYN-A,2022-09-05,100553,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2022-09-08,101096,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2022-10-08,104813,unscheduled,,water pump,0
+SYN-A-08,SYN-A,2022-10-10,105028,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2022-10-17,105809,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2022-11-08,108851,TO-1,,,0
+SYN-A-08,SYN-A,2022-11-21,109542,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2022-11-21,109542,unscheduled,,alternator,0
+SYN-A-08,SYN-A,2022-12-04,110341,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2022-12-19,111713,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2022-12-25,112494,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-01-08,114159,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-01-22,115738,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2023-01-29,116411,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-02-13,116566,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-03-02,118883,TO-1,,,0
+SYN-A-08,SYN-A,2023-03-09,119701,unscheduled,,alternator,0
+SYN-A-08,SYN-A,2023-04-05,122940,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2023-04-13,123772,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-05-07,126303,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-05-09,126606,unscheduled,,alternator,0
+SYN-A-08,SYN-A,2023-05-15,127456,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2023-05-25,128889,TO-1,,,0
+SYN-A-08,SYN-A,2023-06-29,130228,unscheduled,,water pump,0
+SYN-A-08,SYN-A,2023-07-20,132905,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2023-08-02,134771,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2023-08-30,137846,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-08-31,137964,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-09-09,138622,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2023-09-13,139000,TO-1,,,0
+SYN-A-08,SYN-A,2023-09-29,140912,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-10-21,143544,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-10-26,143998,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2023-11-11,145455,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2023-12-10,149008,TO-1,,,0
+SYN-A-08,SYN-A,2024-01-06,152719,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2024-01-23,154883,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2024-02-04,156550,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2024-02-29,158803,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2024-03-03,159085,TO-1,,,0
+SYN-A-08,SYN-A,2024-04-26,165880,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2024-05-09,167163,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2024-05-24,169145,TO-1,,,0
+SYN-A-08,SYN-A,2024-06-10,170509,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2024-07-06,173587,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2024-07-09,173791,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2024-07-22,175507,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2024-07-24,175674,unscheduled,,door valve,0
+SYN-A-08,SYN-A,2024-08-04,176784,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2024-08-13,177927,unscheduled,,water pump,0
+SYN-A-08,SYN-A,2024-08-22,179284,TO-1,,,0
+SYN-A-08,SYN-A,2024-09-02,180251,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2024-10-15,184042,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2024-11-08,187230,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2024-11-09,187400,unscheduled,,alternator,0
+SYN-A-08,SYN-A,2024-11-24,189308,TO-1,,,0
+SYN-A-08,SYN-A,2024-12-09,190973,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2025-01-01,192838,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2025-01-22,195947,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2025-01-26,196279,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2025-02-08,197532,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2025-02-26,199400,TO-1,,,0
+SYN-A-08,SYN-A,2025-02-27,199554,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2025-04-09,204391,unscheduled,,alternator,0
+SYN-A-08,SYN-A,2025-04-24,206084,unscheduled,,release bearing,0
+SYN-A-08,SYN-A,2025-05-07,207226,unscheduled,,spring leaf,0
+SYN-A-08,SYN-A,2025-05-08,207403,unscheduled,,V-belt,0
+SYN-A-08,SYN-A,2025-05-23,209569,TO-1,,,0
+SYN-A-08,SYN-A,2025-06-09,211369,unscheduled,,brake pads,0
+SYN-A-08,SYN-A,2025-06-22,211838,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2021-11-22,20617,TO-1,,,0
+SYN-A-09,SYN-A,2021-12-29,25110,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2022-02-09,30241,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2022-02-13,30637,TO-1,,,0
+SYN-A-09,SYN-A,2022-03-05,33160,unscheduled,,brake pads,0
+SYN-A-09,SYN-A,2022-03-17,33796,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2022-03-20,34255,unscheduled,,V-belt,0
+SYN-A-09,SYN-A,2022-05-10,40771,TO-1,,,0
+SYN-A-09,SYN-A,2022-06-12,44617,unscheduled,,release bearing,0
+SYN-A-09,SYN-A,2022-08-04,50794,TO-1,,,0
+SYN-A-09,SYN-A,2022-10-29,60809,TO-1,,,0
+SYN-A-09,SYN-A,2022-11-16,62771,unscheduled,,door valve,0
+SYN-A-09,SYN-A,2022-12-17,66811,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2023-01-20,70919,TO-1,,,0
+SYN-A-09,SYN-A,2023-04-10,80977,TO-1,,,0
+SYN-A-09,SYN-A,2023-05-14,85452,unscheduled,,water pump,0
+SYN-A-09,SYN-A,2023-06-21,90192,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2023-06-28,91068,TO-1,,,0
+SYN-A-09,SYN-A,2023-07-22,94431,unscheduled,,brake pads,0
+SYN-A-09,SYN-A,2023-08-21,97078,unscheduled,,door valve,0
+SYN-A-09,SYN-A,2023-09-11,98997,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2023-09-29,101119,TO-1,,,0
+SYN-A-09,SYN-A,2023-12-05,110071,unscheduled,,brake pads,0
+SYN-A-09,SYN-A,2023-12-14,111242,TO-1,,,0
+SYN-A-09,SYN-A,2024-01-03,113486,unscheduled,,release bearing,0
+SYN-A-09,SYN-A,2024-01-07,113678,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2024-03-02,120460,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2024-03-11,121328,TO-1,,,0
+SYN-A-09,SYN-A,2024-05-22,131413,TO-1,,,0
+SYN-A-09,SYN-A,2024-06-08,132787,unscheduled,,brake pads,0
+SYN-A-09,SYN-A,2024-08-13,141475,TO-1,,,0
+SYN-A-09,SYN-A,2024-11-02,151542,TO-1,,,0
+SYN-A-09,SYN-A,2024-11-08,152263,unscheduled,,spring leaf,0
+SYN-A-09,SYN-A,2025-01-22,161575,TO-1,,,0
+SYN-A-09,SYN-A,2025-02-24,165729,unscheduled,,alternator,0
+SYN-A-09,SYN-A,2025-04-04,170088,unscheduled,,brake pads,0
+SYN-A-09,SYN-A,2025-04-15,171649,TO-1,,,0
+SYN-A-09,SYN-A,2025-04-22,172537,unscheduled,,release bearing,0
+SYN-A-09,SYN-A,2025-06-05,178030,unscheduled,,brake pads,0
+SYN-A-09,SYN-A,2025-06-22,180271,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2021-11-07,112754,TO-1,,,0
+SYN-A-10,SYN-A,2021-11-14,113655,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2021-12-16,117368,unscheduled,,alternator,0
+SYN-A-10,SYN-A,2022-01-06,119346,unscheduled,,brake pads,0
+SYN-A-10,SYN-A,2022-01-20,120766,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2022-02-07,122887,TO-1,,,0
+SYN-A-10,SYN-A,2022-02-20,124060,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2022-03-05,125679,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2022-04-06,128715,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2022-05-18,132949,TO-1,,,0
+SYN-A-10,SYN-A,2022-05-30,134392,unscheduled,,water pump,0
+SYN-A-10,SYN-A,2022-06-14,135852,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2022-06-19,136366,unscheduled,,brake pads,0
+SYN-A-10,SYN-A,2022-06-26,136792,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2022-07-03,137376,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2022-07-28,140042,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2022-08-24,143071,TO-1,,,0
+SYN-A-10,SYN-A,2022-10-10,148203,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2022-10-14,148326,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2022-11-28,153080,TO-1,,,0
+SYN-A-10,SYN-A,2022-12-01,153367,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2022-12-09,154360,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2022-12-15,155102,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2023-01-07,156666,unscheduled,,alternator,0
+SYN-A-10,SYN-A,2023-01-17,157760,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2023-02-16,158639,unscheduled,,brake pads,0
+SYN-A-10,SYN-A,2023-03-23,161921,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2023-04-03,163198,TO-1,,,0
+SYN-A-10,SYN-A,2023-06-13,170339,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2023-06-29,171472,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2023-07-13,171869,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2023-07-21,172776,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2023-07-27,173304,TO-1,,,0
+SYN-A-10,SYN-A,2023-08-04,174139,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2023-08-21,175960,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2023-09-25,179463,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2023-10-31,182176,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2023-11-06,182904,unscheduled,,alternator,0
+SYN-A-10,SYN-A,2023-11-12,183343,TO-1,,,0
+SYN-A-10,SYN-A,2023-12-23,186660,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2024-01-25,190095,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2024-02-02,190878,unscheduled,,brake pads,0
+SYN-A-10,SYN-A,2024-02-27,193433,TO-1,,,0
+SYN-A-10,SYN-A,2024-03-12,194996,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2024-03-24,196439,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2024-04-16,198701,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2024-06-04,203520,TO-1,,,0
+SYN-A-10,SYN-A,2024-07-02,206522,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2024-08-03,208912,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2024-08-23,209991,unscheduled,,brake pads,0
+SYN-A-10,SYN-A,2024-09-09,211551,unscheduled,,water pump,0
+SYN-A-10,SYN-A,2024-09-27,213574,TO-1,,,0
+SYN-A-10,SYN-A,2024-10-28,216864,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2024-11-01,217375,unscheduled,,water pump,0
+SYN-A-10,SYN-A,2024-11-04,217568,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2024-11-17,218308,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2024-11-24,219017,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2025-01-04,223628,TO-1,,,0
+SYN-A-10,SYN-A,2025-01-07,223957,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2025-01-14,224846,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2025-02-02,226964,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2025-02-21,228514,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2025-03-10,229015,unscheduled,,release bearing,0
+SYN-A-10,SYN-A,2025-03-14,229503,unscheduled,,V-belt,0
+SYN-A-10,SYN-A,2025-04-20,233631,TO-1,,,0
+SYN-A-10,SYN-A,2025-06-04,238364,unscheduled,,brake pads,0
+SYN-A-10,SYN-A,2025-06-19,240097,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2025-06-22,240530,unscheduled,,door valve,0
+SYN-A-10,SYN-A,2025-06-29,241405,unscheduled,,spring leaf,0
+SYN-A-10,SYN-A,2025-06-29,241405,unscheduled,,V-belt,0
+SYN-A-11,SYN-A,2021-12-04,72195,TO-1,,,0
+SYN-A-11,SYN-A,2022-01-03,73580,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2022-01-05,73728,unscheduled,,release bearing,0
+SYN-A-11,SYN-A,2022-01-08,73977,unscheduled,,brake pads,0
+SYN-A-11,SYN-A,2022-02-19,77461,unscheduled,,brake pads,0
+SYN-A-11,SYN-A,2022-03-10,78276,unscheduled,,alternator,0
+SYN-A-11,SYN-A,2022-04-29,82210,TO-1,,,0
+SYN-A-11,SYN-A,2022-08-09,89809,unscheduled,,V-belt,0
+SYN-A-11,SYN-A,2022-09-09,92245,TO-1,,,0
+SYN-A-11,SYN-A,2022-11-28,98831,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2023-01-08,102300,TO-1,,,0
+SYN-A-11,SYN-A,2023-02-21,105771,unscheduled,,release bearing,0
+SYN-A-11,SYN-A,2023-03-13,106958,unscheduled,,brake pads,0
+SYN-A-11,SYN-A,2023-05-10,111395,unscheduled,,door valve,0
+SYN-A-11,SYN-A,2023-05-22,112358,TO-1,,,0
+SYN-A-11,SYN-A,2023-07-06,115934,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2023-07-22,117286,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2023-09-23,122443,TO-1,,,0
+SYN-A-11,SYN-A,2023-11-25,127467,unscheduled,,brake pads,0
+SYN-A-11,SYN-A,2023-12-05,128417,unscheduled,,release bearing,0
+SYN-A-11,SYN-A,2023-12-21,129832,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2024-01-18,132206,unscheduled,,door valve,0
+SYN-A-11,SYN-A,2024-01-21,132449,TO-1,,,0
+SYN-A-11,SYN-A,2024-03-20,136894,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2024-06-03,142487,TO-1,,,0
+SYN-A-11,SYN-A,2024-06-22,143704,unscheduled,,water pump,0
+SYN-A-11,SYN-A,2024-07-25,145661,unscheduled,,alternator,0
+SYN-A-11,SYN-A,2024-08-06,146478,unscheduled,,release bearing,0
+SYN-A-11,SYN-A,2024-10-26,152489,TO-1,,,0
+SYN-A-11,SYN-A,2024-11-16,153365,unscheduled,,brake pads,0
+SYN-A-11,SYN-A,2025-01-06,157066,unscheduled,,spring leaf,0
+SYN-A-11,SYN-A,2025-03-27,162491,TO-1,,,0
+SYN-A-11,SYN-A,2025-04-16,164227,unscheduled,,brake pads,0
+SYN-A-11,SYN-A,2025-06-03,166891,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2021-12-08,138300,TO-1,,,0
+SYN-A-12,SYN-A,2021-12-10,138434,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2022-01-06,140209,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2022-01-29,141902,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2022-02-25,143011,unscheduled,,brake pads,0
+SYN-A-12,SYN-A,2022-03-29,145087,unscheduled,,release bearing,0
+SYN-A-12,SYN-A,2022-05-10,148336,TO-1,,,0
+SYN-A-12,SYN-A,2022-09-21,158351,TO-1,,,0
+SYN-A-12,SYN-A,2022-10-14,160145,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2022-12-06,163212,unscheduled,,release bearing,0
+SYN-A-12,SYN-A,2023-02-11,168404,TO-1,,,0
+SYN-A-12,SYN-A,2023-02-27,169804,unscheduled,,brake pads,0
+SYN-A-12,SYN-A,2023-03-18,170898,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2023-04-27,174238,unscheduled,,door valve,0
+SYN-A-12,SYN-A,2023-05-25,176207,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2023-06-23,178419,TO-1,,,0
+SYN-A-12,SYN-A,2023-07-01,178838,unscheduled,,door valve,0
+SYN-A-12,SYN-A,2023-09-03,182360,unscheduled,,alternator,0
+SYN-A-12,SYN-A,2023-10-03,184218,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2023-10-20,185243,unscheduled,,V-belt,0
+SYN-A-12,SYN-A,2023-11-18,187236,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2023-11-22,187455,unscheduled,,brake pads,0
+SYN-A-12,SYN-A,2023-12-04,188426,TO-1,,,0
+SYN-A-12,SYN-A,2023-12-09,188720,unscheduled,,water pump,0
+SYN-A-12,SYN-A,2024-01-28,191182,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2024-02-08,191897,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2024-05-11,198441,TO-1,,,0
+SYN-A-12,SYN-A,2024-05-29,199619,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2024-07-11,202473,unscheduled,,V-belt,0
+SYN-A-12,SYN-A,2024-07-29,203780,unscheduled,,water pump,0
+SYN-A-12,SYN-A,2024-08-08,204254,unscheduled,,door valve,0
+SYN-A-12,SYN-A,2024-10-06,207438,unscheduled,,brake pads,0
+SYN-A-12,SYN-A,2024-10-31,208270,unscheduled,,release bearing,0
+SYN-A-12,SYN-A,2024-11-03,208464,TO-1,,,0
+SYN-A-12,SYN-A,2024-11-12,208968,unscheduled,,spring leaf,0
+SYN-A-12,SYN-A,2025-03-27,218481,TO-1,,,0
+SYN-A-12,SYN-A,2025-04-10,219495,unscheduled,,release bearing,0
+SYN-A-12,SYN-A,2025-06-30,225170,unscheduled,,door valve,0
+SYN-A-13,SYN-A,2021-12-22,88862,TO-1,,,0
+SYN-A-13,SYN-A,2022-02-18,92319,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2022-03-02,93077,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2022-03-14,93844,unscheduled,,alternator,0
+SYN-A-13,SYN-A,2022-04-25,96274,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2022-05-29,97805,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2022-06-15,98873,TO-1,,,0
+SYN-A-13,SYN-A,2022-06-26,99676,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2022-07-12,99830,unscheduled,,door valve,0
+SYN-A-13,SYN-A,2022-09-05,102848,unscheduled,,V-belt,0
+SYN-A-13,SYN-A,2022-12-13,108882,TO-1,,,0
+SYN-A-13,SYN-A,2023-01-25,111621,unscheduled,,brake pads,0
+SYN-A-13,SYN-A,2023-02-02,112171,unscheduled,,alternator,0
+SYN-A-13,SYN-A,2023-02-15,112993,unscheduled,,release bearing,0
+SYN-A-13,SYN-A,2023-05-29,118909,TO-1,,,0
+SYN-A-13,SYN-A,2023-06-13,119848,unscheduled,,release bearing,0
+SYN-A-13,SYN-A,2023-07-13,121930,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2023-08-31,125084,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2023-10-20,127794,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2023-11-06,128937,TO-1,,,0
+SYN-A-13,SYN-A,2023-11-20,129857,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2023-12-10,130947,unscheduled,,door valve,0
+SYN-A-13,SYN-A,2023-12-19,131157,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2024-02-09,134300,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2024-02-14,134607,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2024-04-06,138007,unscheduled,,brake pads,0
+SYN-A-13,SYN-A,2024-04-20,138952,TO-1,,,0
+SYN-A-13,SYN-A,2024-05-18,140553,unscheduled,,release bearing,0
+SYN-A-13,SYN-A,2024-05-21,140715,unscheduled,,V-belt,0
+SYN-A-13,SYN-A,2024-05-30,141189,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2024-08-19,146427,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2024-09-25,148962,TO-1,,,0
+SYN-A-13,SYN-A,2024-09-29,149183,unscheduled,,V-belt,0
+SYN-A-13,SYN-A,2024-10-03,149436,unscheduled,,spring leaf,0
+SYN-A-13,SYN-A,2025-02-20,157764,unscheduled,,door valve,0
+SYN-A-13,SYN-A,2025-03-13,158991,TO-1,,,0
+SYN-A-13,SYN-A,2025-04-06,160167,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2021-12-10,87109,TO-1,,,0
+SYN-A-14,SYN-A,2021-12-28,88652,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2022-03-23,95391,unscheduled,,brake pads,0
+SYN-A-14,SYN-A,2022-04-12,97128,TO-1,,,0
+SYN-A-14,SYN-A,2022-06-04,100034,unscheduled,,water pump,0
+SYN-A-14,SYN-A,2022-06-21,101354,unscheduled,,V-belt,0
+SYN-A-14,SYN-A,2022-09-01,107176,TO-1,,,0
+SYN-A-14,SYN-A,2022-11-02,112063,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2023-01-08,117220,TO-1,,,0
+SYN-A-14,SYN-A,2023-01-30,118787,unscheduled,,release bearing,0
+SYN-A-14,SYN-A,2023-02-05,119291,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2023-05-21,127229,TO-1,,,0
+SYN-A-14,SYN-A,2023-06-01,128142,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2023-06-27,130582,unscheduled,,brake pads,0
+SYN-A-14,SYN-A,2023-09-24,137265,TO-1,,,0
+SYN-A-14,SYN-A,2023-11-16,141648,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2023-11-19,141887,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2023-12-05,143122,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2024-01-28,147296,TO-1,,,0
+SYN-A-14,SYN-A,2024-04-11,153234,unscheduled,,alternator,0
+SYN-A-14,SYN-A,2024-06-05,157347,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2024-06-05,157347,TO-1,,,0
+SYN-A-14,SYN-A,2024-07-10,160100,unscheduled,,brake pads,0
+SYN-A-14,SYN-A,2024-09-02,164450,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2024-09-16,165648,unscheduled,,V-belt,0
+SYN-A-14,SYN-A,2024-10-08,167440,TO-1,,,0
+SYN-A-14,SYN-A,2024-11-08,168250,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2024-11-19,169018,unscheduled,,spring leaf,0
+SYN-A-14,SYN-A,2025-02-03,175352,unscheduled,,V-belt,0
+SYN-A-14,SYN-A,2025-03-03,177517,TO-1,,,0
+SYN-A-14,SYN-A,2025-05-28,183799,unscheduled,,brake pads,0
+SYN-A-14,SYN-A,2025-05-31,184075,unscheduled,,release bearing,0
+SYN-A-15,SYN-A,2021-12-06,89347,TO-1,,,0
+SYN-A-15,SYN-A,2021-12-21,90680,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2022-02-03,94514,unscheduled,,brake pads,0
+SYN-A-15,SYN-A,2022-02-14,94768,unscheduled,,V-belt,0
+SYN-A-15,SYN-A,2022-02-25,95684,unscheduled,,release bearing,0
+SYN-A-15,SYN-A,2022-03-08,96479,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2022-03-17,97181,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2022-04-14,99420,TO-1,,,0
+SYN-A-15,SYN-A,2022-07-27,108237,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2022-08-13,109427,TO-1,,,0
+SYN-A-15,SYN-A,2022-08-28,110782,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2022-12-17,119431,TO-1,,,0
+SYN-A-15,SYN-A,2023-02-01,122538,unscheduled,,door valve,0
+SYN-A-15,SYN-A,2023-03-22,126392,unscheduled,,alternator,0
+SYN-A-15,SYN-A,2023-04-28,129438,TO-1,,,0
+SYN-A-15,SYN-A,2023-05-31,132094,unscheduled,,water pump,0
+SYN-A-15,SYN-A,2023-05-31,132094,unscheduled,,door valve,0
+SYN-A-15,SYN-A,2023-06-27,134330,unscheduled,,V-belt,0
+SYN-A-15,SYN-A,2023-08-30,139497,TO-1,,,0
+SYN-A-15,SYN-A,2023-12-22,149527,TO-1,,,0
+SYN-A-15,SYN-A,2024-01-13,151134,unscheduled,,brake pads,0
+SYN-A-15,SYN-A,2024-01-20,151709,unscheduled,,door valve,0
+SYN-A-15,SYN-A,2024-03-01,155051,unscheduled,,alternator,0
+SYN-A-15,SYN-A,2024-04-16,158619,unscheduled,,release bearing,0
+SYN-A-15,SYN-A,2024-04-28,159546,TO-1,,,0
+SYN-A-15,SYN-A,2024-08-28,169595,TO-1,,,0
+SYN-A-15,SYN-A,2024-09-09,169945,unscheduled,,V-belt,0
+SYN-A-15,SYN-A,2024-10-06,171876,unscheduled,,V-belt,0
+SYN-A-15,SYN-A,2025-01-05,178725,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2025-01-15,179619,TO-1,,,0
+SYN-A-15,SYN-A,2025-01-27,180737,unscheduled,,door valve,0
+SYN-A-15,SYN-A,2025-02-25,182928,unscheduled,,spring leaf,0
+SYN-A-15,SYN-A,2025-04-19,186611,unscheduled,,brake pads,0
+SYN-A-15,SYN-A,2025-05-25,189627,TO-1,,,0
+SYN-A-15,SYN-A,2025-06-11,190935,unscheduled,,release bearing,0
+SYN-A-15,SYN-A,2025-06-22,191446,unscheduled,,alternator,0
+SYN-A-16,SYN-A,2021-11-08,55322,TO-1,,,0
+SYN-A-16,SYN-A,2021-12-08,59328,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2021-12-10,59328,unscheduled,,V-belt,0
+SYN-A-16,SYN-A,2021-12-23,60831,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2022-01-31,65335,TO-1,,,0
+SYN-A-16,SYN-A,2022-04-12,71737,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2022-04-15,71912,unscheduled,,alternator,0
+SYN-A-16,SYN-A,2022-05-10,74661,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2022-05-16,75409,TO-1,,,0
+SYN-A-16,SYN-A,2022-06-13,78306,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2022-07-29,83341,unscheduled,,door valve,0
+SYN-A-16,SYN-A,2022-08-17,85490,TO-1,,,0
+SYN-A-16,SYN-A,2022-08-21,85942,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2022-08-29,86823,unscheduled,,V-belt,0
+SYN-A-16,SYN-A,2022-09-15,88547,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2022-10-01,90303,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2022-11-14,95564,TO-1,,,0
+SYN-A-16,SYN-A,2022-11-25,96809,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2022-12-04,97906,unscheduled,,V-belt,0
+SYN-A-16,SYN-A,2022-12-30,101248,unscheduled,,door valve,0
+SYN-A-16,SYN-A,2023-01-25,104451,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2023-01-28,104804,unscheduled,,water pump,0
+SYN-A-16,SYN-A,2023-02-04,105611,TO-1,,,0
+SYN-A-16,SYN-A,2023-02-22,107658,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2023-03-22,111064,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2023-05-02,115680,TO-1,,,0
+SYN-A-16,SYN-A,2023-05-27,118461,unscheduled,,V-belt,0
+SYN-A-16,SYN-A,2023-06-15,120846,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2023-07-18,124704,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2023-07-25,125690,TO-1,,,0
+SYN-A-16,SYN-A,2023-08-19,128470,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2023-10-03,133769,unscheduled,,V-belt,0
+SYN-A-16,SYN-A,2023-10-14,135189,unscheduled,,alternator,0
+SYN-A-16,SYN-A,2023-10-20,135794,TO-1,,,0
+SYN-A-16,SYN-A,2023-12-10,141043,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2023-12-22,142440,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2024-01-17,145465,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2024-01-20,145819,TO-1,,,0
+SYN-A-16,SYN-A,2024-04-06,154307,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2024-04-20,155887,TO-1,,,0
+SYN-A-16,SYN-A,2024-05-03,156344,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2024-05-31,159641,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2024-07-26,165917,TO-1,,,0
+SYN-A-16,SYN-A,2024-08-04,167440,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2024-08-11,168389,unscheduled,,water pump,0
+SYN-A-16,SYN-A,2024-10-04,174554,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2024-10-16,175982,TO-1,,,0
+SYN-A-16,SYN-A,2024-10-22,176796,unscheduled,,V-belt,0
+SYN-A-16,SYN-A,2024-12-04,181205,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2024-12-13,182228,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2024-12-14,182328,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2024-12-20,183151,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2024-12-31,184691,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2025-01-10,186095,TO-1,,,0
+SYN-A-16,SYN-A,2025-02-20,190859,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2025-03-20,193904,unscheduled,,spring leaf,0
+SYN-A-16,SYN-A,2025-03-31,195411,unscheduled,,alternator,0
+SYN-A-16,SYN-A,2025-04-05,196194,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2025-04-05,196194,TO-1,,,0
+SYN-A-16,SYN-A,2025-05-19,201024,unscheduled,,release bearing,0
+SYN-A-16,SYN-A,2025-06-10,203516,unscheduled,,brake pads,0
+SYN-A-16,SYN-A,2025-06-30,206289,TO-1,,,0
+SYN-A-17,SYN-A,2021-12-12,52718,TO-1,,,0
+SYN-A-17,SYN-A,2021-12-24,53291,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2022-01-08,54865,unscheduled,,door valve,0
+SYN-A-17,SYN-A,2022-02-27,61730,unscheduled,,release bearing,0
+SYN-A-17,SYN-A,2022-03-07,62744,TO-1,,,0
+SYN-A-17,SYN-A,2022-03-08,62852,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2022-05-17,71762,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2022-05-24,72593,unscheduled,,release bearing,0
+SYN-A-17,SYN-A,2022-05-25,72761,TO-1,,,0
+SYN-A-17,SYN-A,2022-07-08,78322,unscheduled,,brake pads,0
+SYN-A-17,SYN-A,2022-07-15,79334,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2022-08-12,82890,unscheduled,,V-belt,0
+SYN-A-17,SYN-A,2022-08-12,82890,TO-1,,,0
+SYN-A-17,SYN-A,2022-10-30,92960,TO-1,,,0
+SYN-A-17,SYN-A,2022-12-04,96725,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2022-12-27,99858,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2023-01-22,103072,TO-1,,,0
+SYN-A-17,SYN-A,2023-01-30,103849,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2023-02-08,104973,unscheduled,,water pump,0
+SYN-A-17,SYN-A,2023-04-12,113109,TO-1,,,0
+SYN-A-17,SYN-A,2023-06-02,118973,unscheduled,,alternator,0
+SYN-A-17,SYN-A,2023-07-07,122790,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2023-07-10,123132,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2023-07-10,123132,TO-1,,,0
+SYN-A-17,SYN-A,2023-07-29,125190,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2023-08-02,125623,unscheduled,,brake pads,0
+SYN-A-17,SYN-A,2023-09-09,129451,unscheduled,,V-belt,0
+SYN-A-17,SYN-A,2023-09-14,129990,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2023-09-18,130534,unscheduled,,release bearing,0
+SYN-A-17,SYN-A,2023-10-08,133168,TO-1,,,0
+SYN-A-17,SYN-A,2023-11-08,136956,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2024-01-03,143267,TO-1,,,0
+SYN-A-17,SYN-A,2024-03-21,153282,TO-1,,,0
+SYN-A-17,SYN-A,2024-03-25,153965,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2024-04-30,156760,unscheduled,,release bearing,0
+SYN-A-17,SYN-A,2024-05-07,156863,unscheduled,,brake pads,0
+SYN-A-17,SYN-A,2024-06-25,163315,TO-1,,,0
+SYN-A-17,SYN-A,2024-09-06,172455,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2024-09-15,173390,TO-1,,,0
+SYN-A-17,SYN-A,2024-11-01,178454,unscheduled,,V-belt,0
+SYN-A-17,SYN-A,2024-12-10,183406,TO-1,,,0
+SYN-A-17,SYN-A,2024-12-18,184195,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2025-01-18,187866,unscheduled,,release bearing,0
+SYN-A-17,SYN-A,2025-02-28,193398,unscheduled,,spring leaf,0
+SYN-A-17,SYN-A,2025-03-02,193506,TO-1,,,0
+SYN-A-17,SYN-A,2025-03-25,196492,unscheduled,,brake pads,0
+SYN-A-17,SYN-A,2025-05-04,201292,unscheduled,,V-belt,0
+SYN-A-17,SYN-A,2025-05-21,203605,TO-1,,,0
+SYN-A-18,SYN-A,2021-11-30,139755,TO-1,,,0
+SYN-A-18,SYN-A,2021-12-05,140314,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2022-01-02,142843,unscheduled,,door valve,0
+SYN-A-18,SYN-A,2022-02-25,148483,unscheduled,,V-belt,0
+SYN-A-18,SYN-A,2022-03-01,149037,unscheduled,,release bearing,0
+SYN-A-18,SYN-A,2022-03-10,149842,TO-1,,,0
+SYN-A-18,SYN-A,2022-05-22,156702,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2022-05-28,157359,unscheduled,,alternator,0
+SYN-A-18,SYN-A,2022-06-18,159868,TO-1,,,0
+SYN-A-18,SYN-A,2022-07-25,163773,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2022-07-30,164505,unscheduled,,water pump,0
+SYN-A-18,SYN-A,2022-08-01,164721,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2022-08-24,167257,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2022-09-18,169918,TO-1,,,0
+SYN-A-18,SYN-A,2022-12-09,179025,unscheduled,,release bearing,0
+SYN-A-18,SYN-A,2022-12-17,179874,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2022-12-18,180013,TO-1,,,0
+SYN-A-18,SYN-A,2023-01-16,182865,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2023-01-22,183669,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2023-03-08,188440,unscheduled,,V-belt,0
+SYN-A-18,SYN-A,2023-03-22,189821,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2023-03-24,190120,TO-1,,,0
+SYN-A-18,SYN-A,2023-04-25,193168,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2023-05-13,194880,unscheduled,,release bearing,0
+SYN-A-18,SYN-A,2023-07-01,200167,TO-1,,,0
+SYN-A-18,SYN-A,2023-09-07,207052,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2023-10-07,210168,TO-1,,,0
+SYN-A-18,SYN-A,2023-10-13,210900,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2023-11-24,215744,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2024-01-04,219878,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2024-01-09,220273,TO-1,,,0
+SYN-A-18,SYN-A,2024-01-26,222567,unscheduled,,release bearing,0
+SYN-A-18,SYN-A,2024-02-07,223625,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2024-03-03,226332,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2024-04-05,230372,TO-1,,,0
+SYN-A-18,SYN-A,2024-04-11,231122,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2024-04-27,232825,unscheduled,,V-belt,0
+SYN-A-18,SYN-A,2024-05-17,234847,unscheduled,,alternator,0
+SYN-A-18,SYN-A,2024-06-20,238629,unscheduled,,V-belt,0
+SYN-A-18,SYN-A,2024-07-01,239848,unscheduled,,door valve,0
+SYN-A-18,SYN-A,2024-07-07,240442,TO-1,,,0
+SYN-A-18,SYN-A,2024-08-10,244361,unscheduled,,release bearing,0
+SYN-A-18,SYN-A,2024-10-02,250112,unscheduled,,alternator,0
+SYN-A-18,SYN-A,2024-10-06,250447,TO-1,,,0
+SYN-A-18,SYN-A,2024-11-10,254283,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2024-11-16,254489,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2024-11-20,254598,unscheduled,,V-belt,0
+SYN-A-18,SYN-A,2024-11-25,254692,unscheduled,,water pump,0
+SYN-A-18,SYN-A,2024-12-18,256406,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2025-01-05,258025,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2025-01-30,260456,TO-1,,,0
+SYN-A-18,SYN-A,2025-03-19,266105,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2025-04-13,268492,unscheduled,,release bearing,0
+SYN-A-18,SYN-A,2025-05-01,270474,TO-1,,,0
+SYN-A-18,SYN-A,2025-05-08,271212,unscheduled,,spring leaf,0
+SYN-A-18,SYN-A,2025-05-14,271764,unscheduled,,brake pads,0
+SYN-A-18,SYN-A,2025-06-02,273830,unscheduled,,V-belt,0
+SYN-A-19,SYN-A,2021-11-05,145588,TO-1,,,0
+SYN-A-19,SYN-A,2021-11-06,145770,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2021-11-06,145770,unscheduled,,alternator,0
+SYN-A-19,SYN-A,2021-12-11,150246,unscheduled,,brake pads,0
+SYN-A-19,SYN-A,2022-01-18,155721,TO-1,,,0
+SYN-A-19,SYN-A,2022-02-02,157207,unscheduled,,door valve,0
+SYN-A-19,SYN-A,2022-03-02,160853,unscheduled,,V-belt,0
+SYN-A-19,SYN-A,2022-04-15,165469,unscheduled,,release bearing,0
+SYN-A-19,SYN-A,2022-04-17,165776,TO-1,,,0
+SYN-A-19,SYN-A,2022-07-07,175953,TO-1,,,0
+SYN-A-19,SYN-A,2022-07-22,177995,unscheduled,,door valve,0
+SYN-A-19,SYN-A,2022-07-31,178969,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2022-09-21,186013,TO-1,,,0
+SYN-A-19,SYN-A,2022-12-04,196084,TO-1,,,0
+SYN-A-19,SYN-A,2022-12-30,198837,unscheduled,,V-belt,0
+SYN-A-19,SYN-A,2023-02-09,204430,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2023-02-21,206181,TO-1,,,0
+SYN-A-19,SYN-A,2023-04-23,213517,unscheduled,,release bearing,0
+SYN-A-19,SYN-A,2023-05-14,216214,TO-1,,,0
+SYN-A-19,SYN-A,2023-05-20,216876,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2023-06-18,220475,unscheduled,,brake pads,0
+SYN-A-19,SYN-A,2023-07-03,222405,unscheduled,,water pump,0
+SYN-A-19,SYN-A,2023-07-31,226362,TO-1,,,0
+SYN-A-19,SYN-A,2023-08-11,227702,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2023-08-15,228227,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2023-08-17,228478,unscheduled,,alternator,0
+SYN-A-19,SYN-A,2023-09-10,231569,unscheduled,,V-belt,0
+SYN-A-19,SYN-A,2023-10-21,236602,TO-1,,,0
+SYN-A-19,SYN-A,2023-11-08,239117,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2024-01-12,246781,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2024-01-12,246781,TO-1,,,0
+SYN-A-19,SYN-A,2024-01-17,247396,unscheduled,,water pump,0
+SYN-A-19,SYN-A,2024-03-29,256919,TO-1,,,0
+SYN-A-19,SYN-A,2024-06-09,267078,TO-1,,,0
+SYN-A-19,SYN-A,2024-06-23,268917,unscheduled,,brake pads,0
+SYN-A-19,SYN-A,2024-07-11,271321,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2024-07-23,272915,unscheduled,,brake pads,0
+SYN-A-19,SYN-A,2024-08-03,273433,unscheduled,,release bearing,0
+SYN-A-19,SYN-A,2024-09-02,277101,TO-1,,,0
+SYN-A-19,SYN-A,2024-10-19,283360,unscheduled,,alternator,0
+SYN-A-19,SYN-A,2024-11-10,284160,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2024-12-02,287140,TO-1,,,0
+SYN-A-19,SYN-A,2025-01-21,293643,unscheduled,,brake pads,0
+SYN-A-19,SYN-A,2025-02-09,295428,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2025-02-22,297269,TO-1,,,0
+SYN-A-19,SYN-A,2025-03-08,298290,unscheduled,,spring leaf,0
+SYN-A-19,SYN-A,2025-03-30,301111,unscheduled,,V-belt,0
+SYN-A-19,SYN-A,2025-05-15,307336,TO-1,,,0
+SYN-A-19,SYN-A,2025-06-05,309986,unscheduled,,brake pads,0
+SYN-A-20,SYN-A,2021-12-07,84550,TO-1,,,0
+SYN-A-20,SYN-A,2021-12-09,84831,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2022-01-23,90673,unscheduled,,V-belt,0
+SYN-A-20,SYN-A,2022-02-24,94573,TO-1,,,0
+SYN-A-20,SYN-A,2022-03-20,97470,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2022-05-14,104652,TO-1,,,0
+SYN-A-20,SYN-A,2022-07-03,111629,unscheduled,,door valve,0
+SYN-A-20,SYN-A,2022-07-26,114794,TO-1,,,0
+SYN-A-20,SYN-A,2022-08-22,118399,unscheduled,,alternator,0
+SYN-A-20,SYN-A,2022-09-13,120440,unscheduled,,brake pads,0
+SYN-A-20,SYN-A,2022-10-14,124810,TO-1,,,0
+SYN-A-20,SYN-A,2022-10-22,125295,unscheduled,,release bearing,0
+SYN-A-20,SYN-A,2023-01-01,134929,TO-1,,,0
+SYN-A-20,SYN-A,2023-03-22,144952,TO-1,,,0
+SYN-A-20,SYN-A,2023-03-30,145974,unscheduled,,brake pads,0
+SYN-A-20,SYN-A,2023-04-11,147684,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2023-06-08,155078,TO-1,,,0
+SYN-A-20,SYN-A,2023-06-24,156260,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2023-06-24,156260,unscheduled,,V-belt,0
+SYN-A-20,SYN-A,2023-08-25,165182,TO-1,,,0
+SYN-A-20,SYN-A,2023-10-06,169839,unscheduled,,release bearing,0
+SYN-A-20,SYN-A,2023-11-16,175256,TO-1,,,0
+SYN-A-20,SYN-A,2023-12-06,178348,unscheduled,,brake pads,0
+SYN-A-20,SYN-A,2023-12-29,181410,unscheduled,,water pump,0
+SYN-A-20,SYN-A,2024-02-01,185333,TO-1,,,0
+SYN-A-20,SYN-A,2024-02-25,188166,unscheduled,,release bearing,0
+SYN-A-20,SYN-A,2024-04-12,194138,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2024-04-21,195443,TO-1,,,0
+SYN-A-20,SYN-A,2024-05-14,198768,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2024-05-30,201029,unscheduled,,brake pads,0
+SYN-A-20,SYN-A,2024-06-25,204380,unscheduled,,alternator,0
+SYN-A-20,SYN-A,2024-07-04,205624,TO-1,,,0
+SYN-A-20,SYN-A,2024-07-05,205828,unscheduled,,door valve,0
+SYN-A-20,SYN-A,2024-07-15,207213,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2024-07-22,208085,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2024-08-10,210126,unscheduled,,water pump,0
+SYN-A-20,SYN-A,2024-08-17,211160,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2024-09-24,215761,TO-1,,,0
+SYN-A-20,SYN-A,2024-10-30,220860,unscheduled,,alternator,0
+SYN-A-20,SYN-A,2024-12-10,225904,TO-1,,,0
+SYN-A-20,SYN-A,2025-01-01,228763,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2025-01-11,230320,unscheduled,,V-belt,0
+SYN-A-20,SYN-A,2025-01-31,232675,unscheduled,,V-belt,0
+SYN-A-20,SYN-A,2025-02-23,235978,TO-1,,,0
+SYN-A-20,SYN-A,2025-03-04,237244,unscheduled,,release bearing,0
+SYN-A-20,SYN-A,2025-04-27,244712,unscheduled,,spring leaf,0
+SYN-A-20,SYN-A,2025-05-07,246082,TO-1,,,0
+SYN-A-21,SYN-A,2021-12-18,94644,TO-1,,,0
+SYN-A-21,SYN-A,2021-12-20,94778,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2022-02-20,98482,unscheduled,,brake pads,0
+SYN-A-21,SYN-A,2022-02-22,98628,unscheduled,,V-belt,0
+SYN-A-21,SYN-A,2022-03-30,100509,unscheduled,,release bearing,0
+SYN-A-21,SYN-A,2022-05-04,102404,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2022-06-05,104494,unscheduled,,water pump,0
+SYN-A-21,SYN-A,2022-06-08,104732,TO-1,,,0
+SYN-A-21,SYN-A,2022-07-30,108035,unscheduled,,door valve,0
+SYN-A-21,SYN-A,2022-11-14,114740,TO-1,,,0
+SYN-A-21,SYN-A,2023-03-21,122332,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2023-04-27,124815,TO-1,,,0
+SYN-A-21,SYN-A,2023-09-27,134348,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2023-10-06,134818,TO-1,,,0
+SYN-A-21,SYN-A,2023-12-16,138704,unscheduled,,brake pads,0
+SYN-A-21,SYN-A,2024-02-03,141764,unscheduled,,V-belt,0
+SYN-A-21,SYN-A,2024-02-17,142319,unscheduled,,alternator,0
+SYN-A-21,SYN-A,2024-03-26,144833,TO-1,,,0
+SYN-A-21,SYN-A,2024-05-20,148554,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2024-05-20,148554,unscheduled,,V-belt,0
+SYN-A-21,SYN-A,2024-06-15,150484,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2024-08-22,154852,TO-1,,,0
+SYN-A-21,SYN-A,2025-01-28,164886,TO-1,,,0
+SYN-A-21,SYN-A,2025-01-29,164988,unscheduled,,spring leaf,0
+SYN-A-21,SYN-A,2025-05-19,171529,unscheduled,,brake pads,0
+SYN-A-22,SYN-A,2021-11-20,96976,TO-1,,,0
+SYN-A-22,SYN-A,2021-11-21,97068,unscheduled,,alternator,0
+SYN-A-22,SYN-A,2022-02-10,104438,unscheduled,,release bearing,0
+SYN-A-22,SYN-A,2022-03-07,106723,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2022-03-09,107005,TO-1,,,0
+SYN-A-22,SYN-A,2022-03-31,109018,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2022-06-20,116115,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2022-06-28,116654,unscheduled,,alternator,0
+SYN-A-22,SYN-A,2022-07-03,117121,TO-1,,,0
+SYN-A-22,SYN-A,2022-07-30,119016,unscheduled,,release bearing,0
+SYN-A-22,SYN-A,2022-09-17,123032,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2022-10-15,125208,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2022-11-05,127178,TO-1,,,0
+SYN-A-22,SYN-A,2022-11-09,127565,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2022-11-17,128166,unscheduled,,brake pads,0
+SYN-A-22,SYN-A,2023-01-18,134166,unscheduled,,V-belt,0
+SYN-A-22,SYN-A,2023-01-30,135492,unscheduled,,door valve,0
+SYN-A-22,SYN-A,2023-02-01,135720,unscheduled,,alternator,0
+SYN-A-22,SYN-A,2023-02-15,137206,TO-1,,,0
+SYN-A-22,SYN-A,2023-05-24,146285,unscheduled,,brake pads,0
+SYN-A-22,SYN-A,2023-06-01,147211,TO-1,,,0
+SYN-A-22,SYN-A,2023-06-05,147541,unscheduled,,release bearing,0
+SYN-A-22,SYN-A,2023-07-03,150172,unscheduled,,release bearing,0
+SYN-A-22,SYN-A,2023-08-08,153869,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2023-09-04,156534,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2023-09-16,157269,TO-1,,,0
+SYN-A-22,SYN-A,2023-11-25,163464,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2023-12-31,167433,TO-1,,,0
+SYN-A-22,SYN-A,2024-01-20,169165,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2024-01-23,169451,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2024-02-16,171429,unscheduled,,alternator,0
+SYN-A-22,SYN-A,2024-03-23,174139,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2024-04-20,176993,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2024-04-26,177470,TO-1,,,0
+SYN-A-22,SYN-A,2024-05-20,179065,unscheduled,,door valve,0
+SYN-A-22,SYN-A,2024-06-22,182525,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2024-07-23,185464,unscheduled,,release bearing,0
+SYN-A-22,SYN-A,2024-07-23,185464,unscheduled,,water pump,0
+SYN-A-22,SYN-A,2024-08-14,187527,TO-1,,,0
+SYN-A-22,SYN-A,2024-09-01,189290,unscheduled,,brake pads,0
+SYN-A-22,SYN-A,2024-09-21,190967,unscheduled,,alternator,0
+SYN-A-22,SYN-A,2024-09-23,191138,unscheduled,,door valve,0
+SYN-A-22,SYN-A,2024-10-19,193239,unscheduled,,V-belt,0
+SYN-A-22,SYN-A,2024-11-25,196738,unscheduled,,spring leaf,0
+SYN-A-22,SYN-A,2024-12-04,197594,unscheduled,,brake pads,0
+SYN-A-22,SYN-A,2024-12-04,197594,TO-1,,,0
+SYN-A-22,SYN-A,2024-12-14,197945,unscheduled,,V-belt,0
+SYN-A-22,SYN-A,2025-01-13,200986,unscheduled,,release bearing,0
+SYN-A-22,SYN-A,2025-03-25,207625,TO-1,,,0
+SYN-A-22,SYN-A,2025-05-07,212018,unscheduled,,V-belt,0
+SYN-A-22,SYN-A,2025-06-23,216141,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2021-11-08,124747,TO-1,,,0
+SYN-A-23,SYN-A,2021-11-14,125231,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2022-01-29,133205,unscheduled,,door valve,0
+SYN-A-23,SYN-A,2022-02-13,134848,TO-1,,,0
+SYN-A-23,SYN-A,2022-04-10,140310,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2022-05-20,144202,unscheduled,,brake pads,0
+SYN-A-23,SYN-A,2022-05-26,144872,TO-1,,,0
+SYN-A-23,SYN-A,2022-07-08,149667,unscheduled,,release bearing,0
+SYN-A-23,SYN-A,2022-08-04,152236,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2022-08-14,153050,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2022-09-02,154985,TO-1,,,0
+SYN-A-23,SYN-A,2022-11-11,161863,unscheduled,,alternator,0
+SYN-A-23,SYN-A,2022-12-10,165097,unscheduled,,V-belt,0
+SYN-A-23,SYN-A,2022-12-10,165097,TO-1,,,0
+SYN-A-23,SYN-A,2023-01-27,170126,unscheduled,,brake pads,0
+SYN-A-23,SYN-A,2023-03-18,175204,TO-1,,,0
+SYN-A-23,SYN-A,2023-03-23,175528,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2023-05-31,182351,unscheduled,,water pump,0
+SYN-A-23,SYN-A,2023-06-23,184373,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2023-07-03,185269,TO-1,,,0
+SYN-A-23,SYN-A,2023-08-18,188013,unscheduled,,door valve,0
+SYN-A-23,SYN-A,2023-09-10,190172,unscheduled,,alternator,0
+SYN-A-23,SYN-A,2023-10-25,195299,TO-1,,,0
+SYN-A-23,SYN-A,2023-11-16,197748,unscheduled,,brake pads,0
+SYN-A-23,SYN-A,2023-11-29,199176,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2024-01-07,203737,unscheduled,,V-belt,0
+SYN-A-23,SYN-A,2024-01-23,205332,TO-1,,,0
+SYN-A-23,SYN-A,2024-03-18,211235,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2024-04-02,212777,unscheduled,,release bearing,0
+SYN-A-23,SYN-A,2024-05-01,215048,unscheduled,,V-belt,0
+SYN-A-23,SYN-A,2024-05-04,215347,TO-1,,,0
+SYN-A-23,SYN-A,2024-05-20,216788,unscheduled,,door valve,0
+SYN-A-23,SYN-A,2024-08-15,224595,unscheduled,,water pump,0
+SYN-A-23,SYN-A,2024-08-22,225364,TO-1,,,0
+SYN-A-23,SYN-A,2024-11-10,233423,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2024-11-30,235472,TO-1,,,0
+SYN-A-23,SYN-A,2025-01-25,241707,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2025-03-07,245118,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2025-03-10,245499,TO-1,,,0
+SYN-A-23,SYN-A,2025-03-13,245696,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2025-03-15,245914,unscheduled,,V-belt,0
+SYN-A-23,SYN-A,2025-04-16,249071,unscheduled,,spring leaf,0
+SYN-A-23,SYN-A,2025-05-27,253395,unscheduled,,brake pads,0
+SYN-A-23,SYN-A,2025-06-20,255564,TO-1,,,0
+SYN-A-24,SYN-A,2021-11-16,144064,TO-1,,,0
+SYN-A-24,SYN-A,2021-12-05,145550,unscheduled,,release bearing,0
+SYN-A-24,SYN-A,2022-03-05,151957,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2022-03-29,154113,TO-1,,,0
+SYN-A-24,SYN-A,2022-04-08,154524,unscheduled,,brake pads,0
+SYN-A-24,SYN-A,2022-04-13,154776,unscheduled,,release bearing,0
+SYN-A-24,SYN-A,2022-05-26,158116,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2022-07-18,162114,unscheduled,,door valve,0
+SYN-A-24,SYN-A,2022-08-08,163714,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2022-08-13,164123,TO-1,,,0
+SYN-A-24,SYN-A,2022-08-14,164206,unscheduled,,release bearing,0
+SYN-A-24,SYN-A,2022-08-23,164793,unscheduled,,water pump,0
+SYN-A-24,SYN-A,2022-11-02,169832,unscheduled,,brake pads,0
+SYN-A-24,SYN-A,2022-11-26,171369,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2022-12-30,174159,TO-1,,,0
+SYN-A-24,SYN-A,2023-02-01,176974,unscheduled,,release bearing,0
+SYN-A-24,SYN-A,2023-02-02,177078,unscheduled,,V-belt,0
+SYN-A-24,SYN-A,2023-03-15,179692,unscheduled,,alternator,0
+SYN-A-24,SYN-A,2023-05-14,184167,TO-1,,,0
+SYN-A-24,SYN-A,2023-05-29,185224,unscheduled,,water pump,0
+SYN-A-24,SYN-A,2023-06-04,185677,unscheduled,,brake pads,0
+SYN-A-24,SYN-A,2023-07-02,187686,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2023-07-09,188317,unscheduled,,door valve,0
+SYN-A-24,SYN-A,2023-08-30,192235,unscheduled,,V-belt,0
+SYN-A-24,SYN-A,2023-09-19,193778,unscheduled,,release bearing,0
+SYN-A-24,SYN-A,2023-09-24,194186,TO-1,,,0
+SYN-A-24,SYN-A,2023-11-25,198818,unscheduled,,brake pads,0
+SYN-A-24,SYN-A,2023-12-23,200948,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2024-01-10,201971,unscheduled,,alternator,0
+SYN-A-24,SYN-A,2024-02-15,204203,TO-1,,,0
+SYN-A-24,SYN-A,2024-04-02,207510,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2024-05-17,211103,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2024-05-27,211544,unscheduled,,brake pads,0
+SYN-A-24,SYN-A,2024-07-02,214251,TO-1,,,0
+SYN-A-24,SYN-A,2024-08-18,217920,unscheduled,,release bearing,0
+SYN-A-24,SYN-A,2024-11-17,224262,TO-1,,,0
+SYN-A-24,SYN-A,2025-01-01,226373,unscheduled,,brake pads,0
+SYN-A-24,SYN-A,2025-02-08,229194,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2025-02-28,230682,unscheduled,,spring leaf,0
+SYN-A-24,SYN-A,2025-04-01,232966,unscheduled,,V-belt,0
+SYN-A-24,SYN-A,2025-04-18,234313,TO-1,,,0
+SYN-A-25,SYN-A,2021-12-26,48041,TO-1,,,0
+SYN-A-25,SYN-A,2022-01-05,48821,unscheduled,,alternator,0
+SYN-A-25,SYN-A,2022-01-15,49779,unscheduled,,spring leaf,0
+SYN-A-25,SYN-A,2022-03-20,55944,unscheduled,,door valve,0
+SYN-A-25,SYN-A,2022-04-09,57762,unscheduled,,brake pads,0
+SYN-A-25,SYN-A,2022-04-13,58097,TO-1,,,0
+SYN-A-25,SYN-A,2022-04-30,59200,unscheduled,,release bearing,0
+SYN-A-25,SYN-A,2022-08-08,67831,unscheduled,,door valve,0
+SYN-A-25,SYN-A,2022-08-11,68113,TO-1,,,0
+SYN-A-25,SYN-A,2022-11-21,78150,TO-1,,,0
+SYN-A-25,SYN-A,2023-01-08,82830,unscheduled,,spring leaf,0
+SYN-A-25,SYN-A,2023-03-13,88161,TO-1,,,0
+SYN-A-25,SYN-A,2023-05-21,94205,unscheduled,,water pump,0
+SYN-A-25,SYN-A,2023-07-01,98249,TO-1,,,0
+SYN-A-25,SYN-A,2023-09-01,104307,unscheduled,,spring leaf,0
+SYN-A-25,SYN-A,2023-10-11,108295,TO-1,,,0
+SYN-A-25,SYN-A,2023-12-26,115673,unscheduled,,spring leaf,0
+SYN-A-25,SYN-A,2024-01-24,118328,TO-1,,,0
+SYN-A-25,SYN-A,2024-01-26,118591,unscheduled,,V-belt,0
+SYN-A-25,SYN-A,2024-05-09,128379,unscheduled,,brake pads,0
+SYN-A-25,SYN-A,2024-05-09,128379,TO-1,,,0
+SYN-A-25,SYN-A,2024-05-16,129022,unscheduled,,release bearing,0
+SYN-A-25,SYN-A,2024-09-03,138496,TO-1,,,0
+SYN-A-25,SYN-A,2024-11-18,145212,unscheduled,,water pump,0
+SYN-A-25,SYN-A,2024-12-15,147114,unscheduled,,spring leaf,0
+SYN-A-25,SYN-A,2025-01-01,148594,TO-1,,,0
+SYN-A-25,SYN-A,2025-04-21,158604,TO-1,,,0
+SYN-A-25,SYN-A,2025-06-10,161485,unscheduled,,spring leaf,0
+SYN-A-25,SYN-A,2025-06-28,163440,unscheduled,,brake pads,0
+SYN-A-26,SYN-A,2021-12-30,69473,TO-1,,,0
+SYN-A-26,SYN-A,2022-04-17,78771,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2022-04-24,79485,TO-1,,,0
+SYN-A-26,SYN-A,2022-06-05,83408,unscheduled,,release bearing,0
+SYN-A-26,SYN-A,2022-06-29,85744,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2022-07-28,88605,unscheduled,,brake pads,0
+SYN-A-26,SYN-A,2022-08-07,89544,TO-1,,,0
+SYN-A-26,SYN-A,2022-08-10,89881,unscheduled,,door valve,0
+SYN-A-26,SYN-A,2022-10-08,95863,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2022-11-16,99590,TO-1,,,0
+SYN-A-26,SYN-A,2023-03-04,109661,TO-1,,,0
+SYN-A-26,SYN-A,2023-03-30,112046,unscheduled,,V-belt,0
+SYN-A-26,SYN-A,2023-06-18,119693,TO-1,,,0
+SYN-A-26,SYN-A,2023-08-09,125291,unscheduled,,brake pads,0
+SYN-A-26,SYN-A,2023-09-22,129716,TO-1,,,0
+SYN-A-26,SYN-A,2023-12-31,139502,unscheduled,,release bearing,0
+SYN-A-26,SYN-A,2024-01-02,139736,TO-1,,,0
+SYN-A-26,SYN-A,2024-01-04,139900,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2024-01-15,141148,unscheduled,,door valve,0
+SYN-A-26,SYN-A,2024-03-30,148597,unscheduled,,brake pads,0
+SYN-A-26,SYN-A,2024-04-10,149832,TO-1,,,0
+SYN-A-26,SYN-A,2024-06-10,155724,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2024-07-24,159922,TO-1,,,0
+SYN-A-26,SYN-A,2024-09-12,164188,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2024-11-08,170005,TO-1,,,0
+SYN-A-26,SYN-A,2025-01-13,176169,unscheduled,,door valve,0
+SYN-A-26,SYN-A,2025-02-14,179110,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2025-02-25,180021,TO-1,,,0
+SYN-A-26,SYN-A,2025-03-08,181024,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2025-05-05,186706,unscheduled,,alternator,0
+SYN-A-26,SYN-A,2025-05-25,188515,unscheduled,,release bearing,0
+SYN-A-26,SYN-A,2025-05-27,188607,unscheduled,,spring leaf,0
+SYN-A-26,SYN-A,2025-06-10,190037,TO-1,,,0
+SYN-A-27,SYN-A,2021-11-12,122486,TO-1,,,0
+SYN-A-27,SYN-A,2021-11-26,124515,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2022-01-25,132134,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2022-01-28,132572,TO-1,,,0
+SYN-A-27,SYN-A,2022-04-07,141370,unscheduled,,brake pads,0
+SYN-A-27,SYN-A,2022-04-15,142663,TO-1,,,0
+SYN-A-27,SYN-A,2022-06-15,150650,unscheduled,,brake pads,0
+SYN-A-27,SYN-A,2022-06-28,152791,TO-1,,,0
+SYN-A-27,SYN-A,2022-07-11,154746,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2022-09-14,162853,TO-1,,,0
+SYN-A-27,SYN-A,2022-11-21,172142,unscheduled,,brake pads,0
+SYN-A-27,SYN-A,2022-11-26,172939,TO-1,,,0
+SYN-A-27,SYN-A,2022-12-18,175972,unscheduled,,door valve,0
+SYN-A-27,SYN-A,2023-01-14,179921,unscheduled,,V-belt,0
+SYN-A-27,SYN-A,2023-02-06,181949,unscheduled,,water pump,0
+SYN-A-27,SYN-A,2023-02-13,182967,TO-1,,,0
+SYN-A-27,SYN-A,2023-05-06,193082,TO-1,,,0
+SYN-A-27,SYN-A,2023-05-28,195674,unscheduled,,release bearing,0
+SYN-A-27,SYN-A,2023-07-11,202655,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2023-07-16,203205,TO-1,,,0
+SYN-A-27,SYN-A,2023-08-25,207633,unscheduled,,brake pads,0
+SYN-A-27,SYN-A,2023-08-30,208416,unscheduled,,alternator,0
+SYN-A-27,SYN-A,2023-10-03,213224,TO-1,,,0
+SYN-A-27,SYN-A,2023-12-19,223341,TO-1,,,0
+SYN-A-27,SYN-A,2024-01-07,225581,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2024-03-04,233423,TO-1,,,0
+SYN-A-27,SYN-A,2024-05-21,243453,TO-1,,,0
+SYN-A-27,SYN-A,2024-08-06,253570,TO-1,,,0
+SYN-A-27,SYN-A,2024-08-21,255336,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2024-09-14,258566,unscheduled,,door valve,0
+SYN-A-27,SYN-A,2024-10-25,263394,unscheduled,,door valve,0
+SYN-A-27,SYN-A,2024-10-26,263582,TO-1,,,0
+SYN-A-27,SYN-A,2024-12-12,270168,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2025-01-06,273305,unscheduled,,V-belt,0
+SYN-A-27,SYN-A,2025-01-08,273617,TO-1,,,0
+SYN-A-27,SYN-A,2025-01-31,276532,unscheduled,,release bearing,0
+SYN-A-27,SYN-A,2025-02-06,277178,unscheduled,,spring leaf,0
+SYN-A-27,SYN-A,2025-04-22,282392,unscheduled,,alternator,0
+SYN-A-27,SYN-A,2025-05-04,283783,TO-1,,,0
+SYN-A-28,SYN-A,2021-12-27,32477,TO-1,,,0
+SYN-A-28,SYN-A,2022-01-01,33109,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2022-01-05,33457,unscheduled,,water pump,0
+SYN-A-28,SYN-A,2022-01-09,33593,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-02-16,37972,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-02-19,38382,unscheduled,,release bearing,0
+SYN-A-28,SYN-A,2022-02-22,38690,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-03-25,42562,TO-1,,,0
+SYN-A-28,SYN-A,2022-04-13,44584,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2022-06-15,50998,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2022-06-29,52590,TO-1,,,0
+SYN-A-28,SYN-A,2022-07-21,55079,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-07-29,55813,unscheduled,,release bearing,0
+SYN-A-28,SYN-A,2022-08-14,57232,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-09-11,60898,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-09-15,61346,unscheduled,,V-belt,0
+SYN-A-28,SYN-A,2022-09-27,62720,TO-1,,,0
+SYN-A-28,SYN-A,2022-10-09,64506,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-10-24,66376,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2022-11-01,67310,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-11-26,70474,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2022-11-29,70884,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2022-12-04,71388,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2022-12-08,71388,unscheduled,,water pump,0
+SYN-A-28,SYN-A,2022-12-18,72808,TO-1,,,0
+SYN-A-28,SYN-A,2023-01-06,74707,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2023-02-06,78699,unscheduled,,alternator,0
+SYN-A-28,SYN-A,2023-03-12,82410,unscheduled,,release bearing,0
+SYN-A-28,SYN-A,2023-03-13,82533,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2023-03-16,82825,TO-1,,,0
+SYN-A-28,SYN-A,2023-06-05,92951,TO-1,,,0
+SYN-A-28,SYN-A,2023-06-16,93392,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2023-08-24,100147,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2023-09-16,103096,TO-1,,,0
+SYN-A-28,SYN-A,2023-10-15,106147,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2023-10-21,106952,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2023-11-24,111446,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2023-12-06,112988,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2023-12-07,113159,TO-1,,,0
+SYN-A-28,SYN-A,2023-12-12,113655,unscheduled,,water pump,0
+SYN-A-28,SYN-A,2024-01-15,115644,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2024-01-31,116905,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2024-02-09,117768,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2024-02-28,119938,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2024-03-25,123186,TO-1,,,0
+SYN-A-28,SYN-A,2024-04-16,125623,unscheduled,,V-belt,0
+SYN-A-28,SYN-A,2024-05-17,129919,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2024-05-23,130620,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2024-05-27,131122,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2024-05-31,131693,unscheduled,,release bearing,0
+SYN-A-28,SYN-A,2024-06-13,133299,TO-1,,,0
+SYN-A-28,SYN-A,2024-06-22,134526,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2024-08-02,139298,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2024-09-04,143448,TO-1,,,0
+SYN-A-28,SYN-A,2024-09-07,143580,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2024-09-17,144683,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2024-10-19,148592,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2024-11-22,153455,TO-1,,,0
+SYN-A-28,SYN-A,2024-11-30,154658,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2025-01-03,158365,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2025-01-04,158429,unscheduled,,alternator,0
+SYN-A-28,SYN-A,2025-01-08,158840,unscheduled,,water pump,0
+SYN-A-28,SYN-A,2025-01-14,159503,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2025-02-09,162952,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2025-02-14,163526,TO-1,,,0
+SYN-A-28,SYN-A,2025-03-05,165605,unscheduled,,spring leaf,0
+SYN-A-28,SYN-A,2025-03-31,168475,unscheduled,,door valve,0
+SYN-A-28,SYN-A,2025-04-03,168956,unscheduled,,brake pads,0
+SYN-A-28,SYN-A,2025-05-06,172093,unscheduled,,release bearing,0
+SYN-A-28,SYN-A,2025-05-14,172215,unscheduled,,V-belt,0
+SYN-A-28,SYN-A,2025-05-26,173563,TO-1,,,0
+SYN-A-28,SYN-A,2025-05-29,173953,unscheduled,,alternator,0
+SYN-A-29,SYN-A,2021-11-30,84581,TO-1,,,0
+SYN-A-29,SYN-A,2021-12-13,86229,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2022-01-19,90855,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2022-01-24,91647,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2022-02-19,94615,TO-1,,,0
+SYN-A-29,SYN-A,2022-03-22,98791,unscheduled,,release bearing,0
+SYN-A-29,SYN-A,2022-05-05,103897,unscheduled,,water pump,0
+SYN-A-29,SYN-A,2022-05-11,104747,TO-1,,,0
+SYN-A-29,SYN-A,2022-06-06,108499,unscheduled,,V-belt,0
+SYN-A-29,SYN-A,2022-07-22,114824,TO-1,,,0
+SYN-A-29,SYN-A,2022-07-31,116086,unscheduled,,door valve,0
+SYN-A-29,SYN-A,2022-08-09,117090,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2022-08-18,118372,unscheduled,,release bearing,0
+SYN-A-29,SYN-A,2022-09-15,122467,unscheduled,,door valve,0
+SYN-A-29,SYN-A,2022-09-20,123086,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2022-10-07,124862,TO-1,,,0
+SYN-A-29,SYN-A,2022-10-09,125105,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2022-10-12,125586,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2022-10-28,127788,unscheduled,,V-belt,0
+SYN-A-29,SYN-A,2022-12-23,134869,TO-1,,,0
+SYN-A-29,SYN-A,2023-02-08,140289,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2023-03-09,144872,TO-1,,,0
+SYN-A-29,SYN-A,2023-03-20,145211,unscheduled,,alternator,0
+SYN-A-29,SYN-A,2023-05-10,151242,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2023-05-19,152287,unscheduled,,door valve,0
+SYN-A-29,SYN-A,2023-06-12,154987,TO-1,,,0
+SYN-A-29,SYN-A,2023-08-09,162715,unscheduled,,release bearing,0
+SYN-A-29,SYN-A,2023-08-30,165017,TO-1,,,0
+SYN-A-29,SYN-A,2023-09-11,166698,unscheduled,,water pump,0
+SYN-A-29,SYN-A,2023-09-22,167422,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2023-10-06,169284,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2023-11-20,174818,unscheduled,,door valve,0
+SYN-A-29,SYN-A,2023-11-24,175166,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2023-11-24,175166,TO-1,,,0
+SYN-A-29,SYN-A,2023-12-01,175523,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2023-12-21,178057,unscheduled,,release bearing,0
+SYN-A-29,SYN-A,2024-01-26,182663,unscheduled,,V-belt,0
+SYN-A-29,SYN-A,2024-02-14,185299,TO-1,,,0
+SYN-A-29,SYN-A,2024-04-23,193999,unscheduled,,release bearing,0
+SYN-A-29,SYN-A,2024-05-05,195456,TO-1,,,0
+SYN-A-29,SYN-A,2024-05-08,195952,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2024-06-13,200055,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2024-06-21,201075,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2024-07-23,205483,TO-1,,,0
+SYN-A-29,SYN-A,2024-10-13,215547,TO-1,,,0
+SYN-A-29,SYN-A,2024-10-18,215689,unscheduled,,V-belt,0
+SYN-A-29,SYN-A,2024-11-04,218182,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2024-11-06,218652,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2024-12-19,224377,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2024-12-29,225735,TO-1,,,0
+SYN-A-29,SYN-A,2025-01-08,227256,unscheduled,,release bearing,0
+SYN-A-29,SYN-A,2025-01-24,229714,unscheduled,,alternator,0
+SYN-A-29,SYN-A,2025-03-18,235853,TO-1,,,0
+SYN-A-29,SYN-A,2025-04-12,238924,unscheduled,,door valve,0
+SYN-A-29,SYN-A,2025-04-14,239198,unscheduled,,spring leaf,0
+SYN-A-29,SYN-A,2025-05-04,241755,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2025-05-27,245082,unscheduled,,V-belt,0
+SYN-A-29,SYN-A,2025-06-03,245956,TO-1,,,0
+SYN-A-29,SYN-A,2025-06-11,247126,unscheduled,,brake pads,0
+SYN-A-29,SYN-A,2025-06-28,248948,unscheduled,,release bearing,0
+SYN-A-30,SYN-A,2021-12-11,64530,TO-1,,,0
+SYN-A-30,SYN-A,2022-03-02,74644,TO-1,,,0
+SYN-A-30,SYN-A,2022-03-16,76625,unscheduled,,release bearing,0
+SYN-A-30,SYN-A,2022-05-10,84827,TO-1,,,0
+SYN-A-30,SYN-A,2022-07-22,94929,TO-1,,,0
+SYN-A-30,SYN-A,2022-09-30,103618,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2022-10-11,104943,TO-1,,,0
+SYN-A-30,SYN-A,2022-10-17,105715,unscheduled,,brake pads,0
+SYN-A-30,SYN-A,2022-11-23,110820,unscheduled,,V-belt,0
+SYN-A-30,SYN-A,2022-12-22,114202,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2022-12-28,114995,TO-1,,,0
+SYN-A-30,SYN-A,2023-01-06,116296,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-01-07,116486,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-01-21,117980,unscheduled,,door valve,0
+SYN-A-30,SYN-A,2023-01-27,118580,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-02-18,121784,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-03-17,125090,TO-1,,,0
+SYN-A-30,SYN-A,2023-05-29,135107,TO-1,,,0
+SYN-A-30,SYN-A,2023-06-18,137701,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-07-08,140585,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-07-11,141181,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-08-13,145112,TO-1,,,0
+SYN-A-30,SYN-A,2023-08-14,145254,unscheduled,,release bearing,0
+SYN-A-30,SYN-A,2023-09-01,147494,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2023-10-15,153571,unscheduled,,brake pads,0
+SYN-A-30,SYN-A,2023-10-27,155218,TO-1,,,0
+SYN-A-30,SYN-A,2024-01-19,165332,TO-1,,,0
+SYN-A-30,SYN-A,2024-03-29,171952,unscheduled,,V-belt,0
+SYN-A-30,SYN-A,2024-04-25,175418,TO-1,,,0
+SYN-A-30,SYN-A,2024-07-05,185385,unscheduled,,brake pads,0
+SYN-A-30,SYN-A,2024-07-06,185463,TO-1,,,0
+SYN-A-30,SYN-A,2024-08-07,187303,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2024-08-12,187712,unscheduled,,water pump,0
+SYN-A-30,SYN-A,2024-10-02,194055,unscheduled,,door valve,0
+SYN-A-30,SYN-A,2024-10-13,195614,TO-1,,,0
+SYN-A-30,SYN-A,2024-10-30,197428,unscheduled,,brake pads,0
+SYN-A-30,SYN-A,2024-11-29,201308,unscheduled,,release bearing,0
+SYN-A-30,SYN-A,2024-12-30,205719,TO-1,,,0
+SYN-A-30,SYN-A,2025-02-06,210729,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2025-02-17,212266,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2025-03-04,213499,unscheduled,,alternator,0
+SYN-A-30,SYN-A,2025-03-23,215778,TO-1,,,0
+SYN-A-30,SYN-A,2025-04-13,217532,unscheduled,,release bearing,0
+SYN-A-30,SYN-A,2025-04-21,218339,unscheduled,,V-belt,0
+SYN-A-30,SYN-A,2025-05-12,220776,unscheduled,,spring leaf,0
+SYN-A-30,SYN-A,2025-05-18,220952,unscheduled,,brake pads,0
+SYN-A-30,SYN-A,2025-06-27,225880,TO-1,,,0
+SYN-A-31,SYN-A,2021-11-22,122778,TO-1,,,0
+SYN-A-31,SYN-A,2021-12-17,125718,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2022-01-04,127808,unscheduled,,V-belt,0
+SYN-A-31,SYN-A,2022-01-13,128394,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2022-02-09,131324,unscheduled,,release bearing,0
+SYN-A-31,SYN-A,2022-02-16,132025,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2022-02-23,132903,TO-1,,,0
+SYN-A-31,SYN-A,2022-04-10,135972,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2022-05-12,139227,unscheduled,,V-belt,0
+SYN-A-31,SYN-A,2022-06-14,143021,TO-1,,,0
+SYN-A-31,SYN-A,2022-07-12,145565,unscheduled,,water pump,0
+SYN-A-31,SYN-A,2022-07-16,146009,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2022-08-12,148965,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2022-09-20,153045,TO-1,,,0
+SYN-A-31,SYN-A,2022-10-19,155491,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2022-12-02,160013,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2022-12-25,162281,unscheduled,,release bearing,0
+SYN-A-31,SYN-A,2023-01-01,163131,TO-1,,,0
+SYN-A-31,SYN-A,2023-01-27,165647,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2023-04-07,173222,TO-1,,,0
+SYN-A-31,SYN-A,2023-04-17,174133,unscheduled,,V-belt,0
+SYN-A-31,SYN-A,2023-05-15,176792,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2023-05-15,176792,unscheduled,,door valve,0
+SYN-A-31,SYN-A,2023-06-24,181015,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2023-07-15,183195,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2023-07-16,183288,TO-1,,,0
+SYN-A-31,SYN-A,2023-10-18,192082,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2023-10-31,193405,TO-1,,,0
+SYN-A-31,SYN-A,2023-11-10,193718,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2023-11-14,194172,unscheduled,,alternator,0
+SYN-A-31,SYN-A,2023-12-03,196518,unscheduled,,release bearing,0
+SYN-A-31,SYN-A,2023-12-15,197840,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-02-07,203436,TO-1,,,0
+SYN-A-31,SYN-A,2024-03-20,207861,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-04-05,209503,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-04-08,209811,unscheduled,,release bearing,0
+SYN-A-31,SYN-A,2024-05-08,213567,TO-1,,,0
+SYN-A-31,SYN-A,2024-05-24,215463,unscheduled,,V-belt,0
+SYN-A-31,SYN-A,2024-05-31,216107,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2024-06-17,217875,unscheduled,,water pump,0
+SYN-A-31,SYN-A,2024-06-18,217936,unscheduled,,alternator,0
+SYN-A-31,SYN-A,2024-07-04,219300,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-08-07,222572,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-08-24,223239,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-08-28,223623,TO-1,,,0
+SYN-A-31,SYN-A,2024-10-16,229032,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-10-25,230079,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2024-12-01,233649,TO-1,,,0
+SYN-A-31,SYN-A,2024-12-13,234423,unscheduled,,V-belt,0
+SYN-A-31,SYN-A,2024-12-16,234790,unscheduled,,brake pads,0
+SYN-A-31,SYN-A,2024-12-16,234790,unscheduled,,door valve,0
+SYN-A-31,SYN-A,2025-02-09,240532,unscheduled,,door valve,0
+SYN-A-31,SYN-A,2025-03-09,243700,TO-1,,,0
+SYN-A-31,SYN-A,2025-05-11,248737,unscheduled,,spring leaf,0
+SYN-A-31,SYN-A,2025-06-19,251860,unscheduled,,release bearing,0
+SYN-A-32,SYN-A,2021-12-08,144543,TO-1,,,0
+SYN-A-32,SYN-A,2021-12-20,145291,unscheduled,,V-belt,0
+SYN-A-32,SYN-A,2022-01-06,146471,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2022-01-21,147575,unscheduled,,alternator,0
+SYN-A-32,SYN-A,2022-04-10,152524,unscheduled,,brake pads,0
+SYN-A-32,SYN-A,2022-05-04,154093,unscheduled,,release bearing,0
+SYN-A-32,SYN-A,2022-05-11,154617,TO-1,,,0
+SYN-A-32,SYN-A,2022-06-12,156781,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2022-06-29,157797,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2022-08-12,160175,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2022-08-19,160655,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2022-10-01,163353,unscheduled,,brake pads,0
+SYN-A-32,SYN-A,2022-10-27,164199,unscheduled,,release bearing,0
+SYN-A-32,SYN-A,2022-11-04,164700,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2022-11-04,164700,TO-1,,,0
+SYN-A-32,SYN-A,2022-12-10,167077,unscheduled,,V-belt,0
+SYN-A-32,SYN-A,2022-12-29,168504,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2022-12-30,168579,unscheduled,,water pump,0
+SYN-A-32,SYN-A,2023-02-17,171127,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2023-02-20,171315,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2023-04-03,174120,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2023-04-11,174711,TO-1,,,0
+SYN-A-32,SYN-A,2023-05-03,176327,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2023-05-22,177670,unscheduled,,release bearing,0
+SYN-A-32,SYN-A,2023-06-03,178548,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2023-06-30,180432,unscheduled,,alternator,0
+SYN-A-32,SYN-A,2023-07-15,181443,unscheduled,,V-belt,0
+SYN-A-32,SYN-A,2023-08-06,183044,unscheduled,,brake pads,0
+SYN-A-32,SYN-A,2023-09-02,184752,TO-1,,,0
+SYN-A-32,SYN-A,2023-10-01,186647,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2023-12-01,190816,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2024-01-05,192966,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2024-01-25,194458,unscheduled,,brake pads,0
+SYN-A-32,SYN-A,2024-01-29,194760,TO-1,,,0
+SYN-A-32,SYN-A,2024-02-27,196635,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2024-03-22,198292,unscheduled,,V-belt,0
+SYN-A-32,SYN-A,2024-04-21,199290,unscheduled,,release bearing,0
+SYN-A-32,SYN-A,2024-04-24,199530,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2024-05-05,200001,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2024-07-19,204848,TO-1,,,0
+SYN-A-32,SYN-A,2024-09-04,208006,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2024-09-13,208718,unscheduled,,release bearing,0
+SYN-A-32,SYN-A,2024-11-12,212856,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2024-11-14,213045,unscheduled,,alternator,0
+SYN-A-32,SYN-A,2024-12-10,214928,TO-1,,,0
+SYN-A-32,SYN-A,2024-12-19,215504,unscheduled,,V-belt,0
+SYN-A-32,SYN-A,2025-01-11,217128,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2025-01-15,217578,unscheduled,,brake pads,0
+SYN-A-32,SYN-A,2025-02-22,220102,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2025-03-15,221290,unscheduled,,spring leaf,0
+SYN-A-32,SYN-A,2025-04-19,223834,unscheduled,,V-belt,0
+SYN-A-32,SYN-A,2025-05-07,224865,unscheduled,,door valve,0
+SYN-A-32,SYN-A,2025-05-09,224991,TO-1,,,0
+SYN-A-32,SYN-A,2025-06-25,228226,unscheduled,,brake pads,0
+SYN-A-32,SYN-A,2025-06-26,228299,unscheduled,,release bearing,0
+SYN-B-01,SYN-B,2024-10-26,9440,TO-1,,,0
+SYN-B-01,SYN-B,2024-10-31,10089,unscheduled,,brake pads,0
+SYN-B-01,SYN-B,2024-11-01,10217,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-01-06,19570,TO-1,,,0
+SYN-B-01,SYN-B,2025-03-02,27256,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-03-17,29644,TO-1,,,0
+SYN-B-01,SYN-B,2025-03-27,31026,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-04-09,32487,unscheduled,,release bearing,0
+SYN-B-01,SYN-B,2025-05-19,38935,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-05-19,38935,unscheduled,,water pump,0
+SYN-B-01,SYN-B,2025-05-27,39765,TO-1,,,0
+SYN-B-01,SYN-B,2025-06-14,42656,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-07-03,44943,unscheduled,,alternator,0
+SYN-B-01,SYN-B,2025-08-05,49949,TO-1,,,0
+SYN-B-01,SYN-B,2025-08-25,52652,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-10-15,60068,TO-1,,,0
+SYN-B-01,SYN-B,2025-11-01,62725,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2025-11-02,62877,unscheduled,,door valve,0
+SYN-B-01,SYN-B,2025-12-24,70159,unscheduled,,V-belt,0
+SYN-B-01,SYN-B,2025-12-24,70159,TO-1,,,0
+SYN-B-01,SYN-B,2026-02-22,78979,unscheduled,,release bearing,0
+SYN-B-01,SYN-B,2026-03-02,80213,TO-1,,,0
+SYN-B-01,SYN-B,2026-03-18,82387,unscheduled,,door valve,0
+SYN-B-01,SYN-B,2026-04-05,84630,unscheduled,,V-belt,0
+SYN-B-01,SYN-B,2026-04-07,84933,unscheduled,,brake pads,0
+SYN-B-01,SYN-B,2026-04-13,85262,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2026-05-20,90215,TO-1,,,0
+SYN-B-01,SYN-B,2026-06-11,93163,unscheduled,,spring leaf,0
+SYN-B-01,SYN-B,2026-07-27,99312,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2024-10-19,16824,TO-1,,,0
+SYN-B-02,SYN-B,2024-10-27,17029,unscheduled,,V-belt,0
+SYN-B-02,SYN-B,2024-11-02,17232,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2024-11-08,18682,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2024-11-09,18949,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2024-11-10,19233,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2024-11-18,21023,unscheduled,,door valve,0
+SYN-B-02,SYN-B,2024-11-26,23189,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2024-12-02,23628,unscheduled,,door valve,0
+SYN-B-02,SYN-B,2024-12-11,24989,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2024-12-20,27002,TO-1,,,0
+SYN-B-02,SYN-B,2025-01-11,32158,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2025-01-11,32158,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-01-14,32983,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2025-01-17,33751,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-01-17,33751,unscheduled,,V-belt,0
+SYN-B-02,SYN-B,2025-01-30,37069,TO-1,,,0
+SYN-B-02,SYN-B,2025-02-14,40923,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2025-02-16,41417,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-02-20,42501,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2025-03-11,47166,TO-1,,,0
+SYN-B-02,SYN-B,2025-03-27,50895,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-04-15,54809,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-04-17,55309,unscheduled,,door valve,0
+SYN-B-02,SYN-B,2025-04-24,57360,TO-1,,,0
+SYN-B-02,SYN-B,2025-05-25,61884,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2025-06-09,65044,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2025-06-20,67406,TO-1,,,0
+SYN-B-02,SYN-B,2025-07-06,71260,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-07-21,74898,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2025-07-30,77450,TO-1,,,0
+SYN-B-02,SYN-B,2025-08-13,80475,unscheduled,,V-belt,0
+SYN-B-02,SYN-B,2025-08-17,81195,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-08-23,82697,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-09-14,87279,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-09-16,87594,TO-1,,,0
+SYN-B-02,SYN-B,2025-10-05,91835,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-10-14,93920,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2025-10-20,95510,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-10-28,97194,unscheduled,,V-belt,0
+SYN-B-02,SYN-B,2025-10-30,97824,TO-1,,,0
+SYN-B-02,SYN-B,2025-11-02,98107,unscheduled,,water pump,0
+SYN-B-02,SYN-B,2025-11-04,98669,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2025-11-10,100286,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2025-12-17,107717,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2025-12-19,108025,TO-1,,,0
+SYN-B-02,SYN-B,2026-01-09,112746,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2026-01-16,113792,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-01-17,114029,unscheduled,,door valve,0
+SYN-B-02,SYN-B,2026-02-02,117998,unscheduled,,door valve,0
+SYN-B-02,SYN-B,2026-02-03,118202,TO-1,,,0
+SYN-B-02,SYN-B,2026-02-20,122658,unscheduled,,V-belt,0
+SYN-B-02,SYN-B,2026-03-03,123432,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-03-11,125597,unscheduled,,release bearing,0
+SYN-B-02,SYN-B,2026-03-12,125879,unscheduled,,alternator,0
+SYN-B-02,SYN-B,2026-03-24,126487,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2026-03-30,128006,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-04-01,128370,TO-1,,,0
+SYN-B-02,SYN-B,2026-04-16,131572,unscheduled,,brake pads,0
+SYN-B-02,SYN-B,2026-05-18,138405,TO-1,,,0
+SYN-B-02,SYN-B,2026-06-06,142777,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-06-21,146117,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-07-01,148428,TO-1,,,0
+SYN-B-02,SYN-B,2026-07-04,149249,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-07-07,149570,unscheduled,,alternator,0
+SYN-B-02,SYN-B,2026-07-07,149570,unscheduled,,door valve,0
+SYN-B-02,SYN-B,2026-07-19,152088,unscheduled,,spring leaf,0
+SYN-B-02,SYN-B,2026-07-29,154332,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2024-09-05,9973,TO-1,,,0
+SYN-B-03,SYN-B,2024-09-11,11061,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2024-09-13,11539,unscheduled,,door valve,0
+SYN-B-03,SYN-B,2024-09-14,11759,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2024-09-25,14241,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2024-10-04,14589,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2024-10-17,17343,unscheduled,,door valve,0
+SYN-B-03,SYN-B,2024-10-23,18551,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2024-10-30,20047,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2024-10-30,20047,TO-1,,,0
+SYN-B-03,SYN-B,2024-11-13,21869,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2024-12-16,27990,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2024-12-22,29089,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2024-12-28,30112,TO-1,,,0
+SYN-B-03,SYN-B,2025-01-06,30817,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2025-01-13,32104,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-01-21,33585,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2025-01-31,35731,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2025-02-25,40135,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2025-02-25,40135,TO-1,,,0
+SYN-B-03,SYN-B,2025-03-14,43763,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-03-22,44795,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2025-04-01,45957,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-04-12,48141,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2025-04-20,48456,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-04-25,48917,unscheduled,,alternator,0
+SYN-B-03,SYN-B,2025-05-03,50186,TO-1,,,0
+SYN-B-03,SYN-B,2025-06-15,58450,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2025-06-16,58692,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-06-25,60223,TO-1,,,0
+SYN-B-03,SYN-B,2025-07-12,63360,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2025-07-14,63892,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-07-23,65768,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-08-04,67258,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2025-08-12,67416,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2025-08-15,68030,unscheduled,,door valve,0
+SYN-B-03,SYN-B,2025-08-17,68454,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-08-22,69456,unscheduled,,water pump,0
+SYN-B-03,SYN-B,2025-08-24,69802,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2025-08-29,70437,TO-1,,,0
+SYN-B-03,SYN-B,2025-08-30,70602,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-09-26,75108,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-10-17,78666,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-10-20,79319,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2025-10-26,80577,TO-1,,,0
+SYN-B-03,SYN-B,2025-11-05,82614,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-11-18,85101,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-12-04,87207,unscheduled,,alternator,0
+SYN-B-03,SYN-B,2025-12-16,89835,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-12-19,90271,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-12-20,90585,TO-1,,,0
+SYN-B-03,SYN-B,2025-12-24,91397,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2025-12-25,91553,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2026-01-01,92813,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-01-04,93379,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2026-01-26,96844,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-02-12,100111,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-02-16,100708,TO-1,,,0
+SYN-B-03,SYN-B,2026-02-24,102276,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-03-11,103941,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-03-14,104590,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2026-03-31,107153,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-04-10,109210,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2026-04-26,110756,unscheduled,,V-belt,0
+SYN-B-03,SYN-B,2026-04-26,110756,TO-1,,,0
+SYN-B-03,SYN-B,2026-05-04,112293,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-05-06,112662,unscheduled,,door valve,0
+SYN-B-03,SYN-B,2026-05-26,114313,unscheduled,,door valve,0
+SYN-B-03,SYN-B,2026-06-02,115537,unscheduled,,spring leaf,0
+SYN-B-03,SYN-B,2026-06-11,117036,unscheduled,,brake pads,0
+SYN-B-03,SYN-B,2026-06-21,119016,unscheduled,,alternator,0
+SYN-B-03,SYN-B,2026-07-09,120620,unscheduled,,release bearing,0
+SYN-B-03,SYN-B,2026-07-10,120827,TO-1,,,0
+SYN-B-03,SYN-B,2026-07-26,124109,unscheduled,,brake pads,0
+SYN-B-04,SYN-B,2024-10-13,2346,TO-1,,,0
+SYN-B-04,SYN-B,2024-10-14,2629,unscheduled,,water pump,0
+SYN-B-04,SYN-B,2024-11-19,10509,unscheduled,,release bearing,0
+SYN-B-04,SYN-B,2024-11-24,11685,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2024-11-29,12364,unscheduled,,door valve,0
+SYN-B-04,SYN-B,2024-11-29,12364,TO-1,,,0
+SYN-B-04,SYN-B,2024-12-16,15458,unscheduled,,brake pads,0
+SYN-B-04,SYN-B,2025-01-03,17985,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-01-10,19442,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-01-25,22473,TO-1,,,0
+SYN-B-04,SYN-B,2025-03-15,32534,TO-1,,,0
+SYN-B-04,SYN-B,2025-03-21,33898,unscheduled,,brake pads,0
+SYN-B-04,SYN-B,2025-03-26,35250,unscheduled,,V-belt,0
+SYN-B-04,SYN-B,2025-03-28,35766,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-04-11,38638,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-04-15,39434,unscheduled,,alternator,0
+SYN-B-04,SYN-B,2025-04-30,42287,unscheduled,,water pump,0
+SYN-B-04,SYN-B,2025-05-16,42589,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-05-16,42589,TO-1,,,0
+SYN-B-04,SYN-B,2025-07-03,52643,TO-1,,,0
+SYN-B-04,SYN-B,2025-07-16,55301,unscheduled,,door valve,0
+SYN-B-04,SYN-B,2025-07-18,55643,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-08-05,59368,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-08-17,60647,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-08-29,62792,TO-1,,,0
+SYN-B-04,SYN-B,2025-09-12,65171,unscheduled,,release bearing,0
+SYN-B-04,SYN-B,2025-09-20,67174,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-10-15,70662,unscheduled,,brake pads,0
+SYN-B-04,SYN-B,2025-10-24,72899,TO-1,,,0
+SYN-B-04,SYN-B,2025-11-05,74930,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-11-10,76128,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2025-11-16,77289,unscheduled,,door valve,0
+SYN-B-04,SYN-B,2025-12-11,83016,TO-1,,,0
+SYN-B-04,SYN-B,2026-01-12,89517,unscheduled,,V-belt,0
+SYN-B-04,SYN-B,2026-02-03,91683,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2026-02-11,93210,TO-1,,,0
+SYN-B-04,SYN-B,2026-04-03,103433,TO-1,,,0
+SYN-B-04,SYN-B,2026-04-11,104971,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2026-04-26,107202,unscheduled,,release bearing,0
+SYN-B-04,SYN-B,2026-05-09,109544,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2026-05-12,110280,unscheduled,,brake pads,0
+SYN-B-04,SYN-B,2026-05-28,113631,TO-1,,,0
+SYN-B-04,SYN-B,2026-06-28,120299,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2026-07-09,121901,unscheduled,,spring leaf,0
+SYN-B-04,SYN-B,2026-07-17,123646,TO-1,,,0
+SYN-B-05,SYN-B,2024-09-20,14488,TO-1,,,0
+SYN-B-05,SYN-B,2024-09-26,15158,unscheduled,,spring leaf,0
+SYN-B-05,SYN-B,2024-10-14,17132,unscheduled,,release bearing,0
+SYN-B-05,SYN-B,2024-11-06,20898,unscheduled,,V-belt,0
+SYN-B-05,SYN-B,2024-11-29,23990,unscheduled,,brake pads,0
+SYN-B-05,SYN-B,2024-12-02,24515,TO-1,,,0
+SYN-B-05,SYN-B,2024-12-21,26902,unscheduled,,spring leaf,0
+SYN-B-05,SYN-B,2025-01-24,30788,unscheduled,,door valve,0
+SYN-B-05,SYN-B,2025-02-19,34626,TO-1,,,0
+SYN-B-05,SYN-B,2025-03-02,36298,unscheduled,,alternator,0
+SYN-B-05,SYN-B,2025-04-15,41775,unscheduled,,water pump,0
+SYN-B-05,SYN-B,2025-05-04,44684,TO-1,,,0
+SYN-B-05,SYN-B,2025-07-09,53969,unscheduled,,V-belt,0
+SYN-B-05,SYN-B,2025-07-14,54702,TO-1,,,0
+SYN-B-05,SYN-B,2025-09-02,62181,unscheduled,,brake pads,0
+SYN-B-05,SYN-B,2025-09-05,62628,unscheduled,,spring leaf,0
+SYN-B-05,SYN-B,2025-09-26,63637,unscheduled,,V-belt,0
+SYN-B-05,SYN-B,2025-10-03,64727,TO-1,,,0
+SYN-B-05,SYN-B,2025-11-28,72772,unscheduled,,spring leaf,0
+SYN-B-05,SYN-B,2025-12-11,74863,TO-1,,,0
+SYN-B-05,SYN-B,2026-02-07,82326,unscheduled,,release bearing,0
+SYN-B-05,SYN-B,2026-02-24,84898,TO-1,,,0
+SYN-B-05,SYN-B,2026-03-03,85813,unscheduled,,water pump,0
+SYN-B-05,SYN-B,2026-05-01,94922,TO-1,,,0
+SYN-B-05,SYN-B,2026-05-24,98106,unscheduled,,brake pads,0
+SYN-B-05,SYN-B,2026-05-27,98647,unscheduled,,spring leaf,0
+SYN-B-05,SYN-B,2026-07-01,103985,unscheduled,,spring leaf,0
+SYN-B-05,SYN-B,2026-07-07,104963,TO-1,,,0
+SYN-B-06,SYN-B,2024-10-08,12043,TO-1,,,0
+SYN-B-06,SYN-B,2024-10-09,12229,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2024-10-24,14039,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2024-10-28,14802,unscheduled,,door valve,0
+SYN-B-06,SYN-B,2024-11-20,17611,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2024-12-07,19948,unscheduled,,V-belt,0
+SYN-B-06,SYN-B,2024-12-18,21367,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2024-12-23,22078,TO-1,,,0
+SYN-B-06,SYN-B,2025-01-13,24918,unscheduled,,brake pads,0
+SYN-B-06,SYN-B,2025-01-26,27084,unscheduled,,release bearing,0
+SYN-B-06,SYN-B,2025-02-28,32154,TO-1,,,0
+SYN-B-06,SYN-B,2025-03-02,32538,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2025-05-04,41705,unscheduled,,brake pads,0
+SYN-B-06,SYN-B,2025-05-09,42399,TO-1,,,0
+SYN-B-06,SYN-B,2025-06-06,46313,unscheduled,,alternator,0
+SYN-B-06,SYN-B,2025-07-15,52410,TO-1,,,0
+SYN-B-06,SYN-B,2025-08-20,57272,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2025-08-27,58073,unscheduled,,water pump,0
+SYN-B-06,SYN-B,2025-09-24,62565,TO-1,,,0
+SYN-B-06,SYN-B,2025-10-17,63756,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2025-10-20,64275,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2025-10-21,64414,unscheduled,,brake pads,0
+SYN-B-06,SYN-B,2025-10-24,64924,unscheduled,,V-belt,0
+SYN-B-06,SYN-B,2025-11-08,67156,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2025-12-02,70346,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2025-12-19,72651,TO-1,,,0
+SYN-B-06,SYN-B,2026-01-03,74720,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2026-01-13,76138,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2026-01-31,77142,unscheduled,,release bearing,0
+SYN-B-06,SYN-B,2026-03-12,82905,unscheduled,,brake pads,0
+SYN-B-06,SYN-B,2026-03-12,82905,TO-1,,,0
+SYN-B-06,SYN-B,2026-03-27,85148,unscheduled,,spring leaf,0
+SYN-B-06,SYN-B,2026-04-27,89751,unscheduled,,V-belt,0
+SYN-B-06,SYN-B,2026-05-21,93011,TO-1,,,0
+SYN-B-06,SYN-B,2026-07-29,103014,TO-1,,,0
+SYN-B-07,SYN-B,2024-09-20,12632,TO-1,,,0
+SYN-B-07,SYN-B,2024-09-21,12833,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2024-11-04,22906,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2024-11-04,22906,TO-1,,,0
+SYN-B-07,SYN-B,2024-11-22,26254,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2024-12-19,32421,unscheduled,,door valve,0
+SYN-B-07,SYN-B,2024-12-21,32956,TO-1,,,0
+SYN-B-07,SYN-B,2024-12-27,33947,unscheduled,,alternator,0
+SYN-B-07,SYN-B,2025-01-11,35446,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-01-17,37271,unscheduled,,door valve,0
+SYN-B-07,SYN-B,2025-01-30,40576,unscheduled,,brake pads,0
+SYN-B-07,SYN-B,2025-01-31,40850,unscheduled,,V-belt,0
+SYN-B-07,SYN-B,2025-02-10,43048,TO-1,,,0
+SYN-B-07,SYN-B,2025-03-14,48357,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-03-17,48993,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2025-03-25,49491,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-04-09,53198,TO-1,,,0
+SYN-B-07,SYN-B,2025-04-21,55284,unscheduled,,brake pads,0
+SYN-B-07,SYN-B,2025-04-30,57285,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-05-14,60415,unscheduled,,water pump,0
+SYN-B-07,SYN-B,2025-05-25,62847,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-05-26,63235,TO-1,,,0
+SYN-B-07,SYN-B,2025-06-10,66281,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-06-21,69266,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2025-07-07,73129,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2025-07-08,73526,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-07-08,73526,TO-1,,,0
+SYN-B-07,SYN-B,2025-07-17,75589,unscheduled,,alternator,0
+SYN-B-07,SYN-B,2025-07-20,76270,unscheduled,,brake pads,0
+SYN-B-07,SYN-B,2025-08-01,78687,unscheduled,,door valve,0
+SYN-B-07,SYN-B,2025-08-21,83576,TO-1,,,0
+SYN-B-07,SYN-B,2025-09-20,90448,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2025-10-04,93760,TO-1,,,0
+SYN-B-07,SYN-B,2025-10-09,94932,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-10-17,96773,unscheduled,,V-belt,0
+SYN-B-07,SYN-B,2025-10-29,99542,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2025-11-18,102492,unscheduled,,brake pads,0
+SYN-B-07,SYN-B,2025-11-26,103840,TO-1,,,0
+SYN-B-07,SYN-B,2025-12-14,107660,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-01-01,110669,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-01-01,110669,unscheduled,,V-belt,0
+SYN-B-07,SYN-B,2026-01-10,113895,TO-1,,,0
+SYN-B-07,SYN-B,2026-01-14,114814,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2026-02-13,122257,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-02-20,124009,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-02-20,124009,TO-1,,,0
+SYN-B-07,SYN-B,2026-03-14,129474,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-03-24,131643,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-04-03,134099,TO-1,,,0
+SYN-B-07,SYN-B,2026-04-09,135746,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-04-26,138945,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2026-05-03,140685,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-05-06,141346,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-05-21,143997,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2026-05-22,144318,TO-1,,,0
+SYN-B-07,SYN-B,2026-06-07,147500,unscheduled,,brake pads,0
+SYN-B-07,SYN-B,2026-06-10,148118,unscheduled,,spring leaf,0
+SYN-B-07,SYN-B,2026-06-15,149046,unscheduled,,V-belt,0
+SYN-B-07,SYN-B,2026-07-15,151558,unscheduled,,release bearing,0
+SYN-B-07,SYN-B,2026-07-23,152785,unscheduled,,alternator,0
+SYN-B-07,SYN-B,2026-07-29,154587,TO-1,,,0
+SYN-B-08,SYN-B,2024-09-03,8703,TO-1,,,0
+SYN-B-08,SYN-B,2024-09-10,9564,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2024-09-28,13228,unscheduled,,release bearing,0
+SYN-B-08,SYN-B,2024-10-09,16067,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2024-10-15,17251,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2024-10-18,18069,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2024-10-21,18748,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2024-10-21,18748,TO-1,,,0
+SYN-B-08,SYN-B,2024-11-07,22458,unscheduled,,alternator,0
+SYN-B-08,SYN-B,2024-11-11,23629,unscheduled,,water pump,0
+SYN-B-08,SYN-B,2024-11-16,24730,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2024-11-18,25158,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2024-12-05,26252,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2024-12-10,27922,unscheduled,,door valve,0
+SYN-B-08,SYN-B,2024-12-14,28890,TO-1,,,0
+SYN-B-08,SYN-B,2024-12-26,31661,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-01-14,36063,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2025-01-19,37338,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2025-01-21,38035,unscheduled,,alternator,0
+SYN-B-08,SYN-B,2025-01-25,38918,TO-1,,,0
+SYN-B-08,SYN-B,2025-02-11,42444,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-02-21,44319,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-03-01,44630,unscheduled,,release bearing,0
+SYN-B-08,SYN-B,2025-03-23,49047,TO-1,,,0
+SYN-B-08,SYN-B,2025-04-25,56496,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2025-05-01,56841,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-05-08,58292,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-05-13,59211,TO-1,,,0
+SYN-B-08,SYN-B,2025-05-18,60375,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2025-05-31,63778,unscheduled,,release bearing,0
+SYN-B-08,SYN-B,2025-06-15,66713,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-06-26,69295,TO-1,,,0
+SYN-B-08,SYN-B,2025-07-19,72794,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-08-02,75255,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2025-08-18,77763,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-08-24,79641,unscheduled,,water pump,0
+SYN-B-08,SYN-B,2025-08-24,79641,TO-1,,,0
+SYN-B-08,SYN-B,2025-09-11,83832,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-09-11,83832,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2025-09-26,87933,unscheduled,,door valve,0
+SYN-B-08,SYN-B,2025-09-29,88502,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-10-04,89754,TO-1,,,0
+SYN-B-08,SYN-B,2025-10-27,94418,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-10-28,94600,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2025-11-19,97850,unscheduled,,water pump,0
+SYN-B-08,SYN-B,2025-11-26,100012,TO-1,,,0
+SYN-B-08,SYN-B,2025-12-07,102906,unscheduled,,door valve,0
+SYN-B-08,SYN-B,2025-12-23,106852,unscheduled,,release bearing,0
+SYN-B-08,SYN-B,2025-12-29,107281,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2025-12-29,107281,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2026-01-09,110127,TO-1,,,0
+SYN-B-08,SYN-B,2026-01-15,111299,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2026-01-19,112240,unscheduled,,door valve,0
+SYN-B-08,SYN-B,2026-01-28,114645,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2026-02-08,115009,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2026-02-15,116645,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2026-03-04,120237,TO-1,,,0
+SYN-B-08,SYN-B,2026-03-29,126454,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2026-04-08,128618,unscheduled,,release bearing,0
+SYN-B-08,SYN-B,2026-04-11,129564,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2026-04-14,130283,TO-1,,,0
+SYN-B-08,SYN-B,2026-05-20,138680,unscheduled,,alternator,0
+SYN-B-08,SYN-B,2026-05-21,138939,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2026-05-27,140400,TO-1,,,0
+SYN-B-08,SYN-B,2026-06-02,141696,unscheduled,,spring leaf,0
+SYN-B-08,SYN-B,2026-06-23,143063,unscheduled,,brake pads,0
+SYN-B-08,SYN-B,2026-07-02,145494,unscheduled,,V-belt,0
+SYN-B-08,SYN-B,2026-07-25,150511,unscheduled,,door valve,0
+SYN-B-08,SYN-B,2026-07-25,150511,TO-1,,,0
+SYN-B-08,SYN-B,2026-07-29,151577,unscheduled,,release bearing,0
+SYN-B-09,SYN-B,2024-09-18,15754,TO-1,,,0
+SYN-B-09,SYN-B,2024-10-23,23172,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2024-10-23,23172,unscheduled,,V-belt,0
+SYN-B-09,SYN-B,2024-11-02,25754,TO-1,,,0
+SYN-B-09,SYN-B,2024-11-18,29523,unscheduled,,brake pads,0
+SYN-B-09,SYN-B,2024-11-22,30502,unscheduled,,alternator,0
+SYN-B-09,SYN-B,2024-12-10,34507,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2024-12-16,35868,TO-1,,,0
+SYN-B-09,SYN-B,2024-12-23,37397,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-01-03,40274,unscheduled,,release bearing,0
+SYN-B-09,SYN-B,2025-01-28,45988,TO-1,,,0
+SYN-B-09,SYN-B,2025-01-31,46877,unscheduled,,door valve,0
+SYN-B-09,SYN-B,2025-03-02,53182,unscheduled,,brake pads,0
+SYN-B-09,SYN-B,2025-03-11,54654,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-03-19,56109,TO-1,,,0
+SYN-B-09,SYN-B,2025-03-23,57074,unscheduled,,V-belt,0
+SYN-B-09,SYN-B,2025-04-05,60465,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-04-27,64804,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-05-02,66193,TO-1,,,0
+SYN-B-09,SYN-B,2025-05-04,66697,unscheduled,,water pump,0
+SYN-B-09,SYN-B,2025-05-23,70743,unscheduled,,release bearing,0
+SYN-B-09,SYN-B,2025-05-31,72797,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-06-16,76293,TO-1,,,0
+SYN-B-09,SYN-B,2025-07-31,84028,unscheduled,,brake pads,0
+SYN-B-09,SYN-B,2025-08-10,86578,TO-1,,,0
+SYN-B-09,SYN-B,2025-08-13,87364,unscheduled,,V-belt,0
+SYN-B-09,SYN-B,2025-08-24,89142,unscheduled,,release bearing,0
+SYN-B-09,SYN-B,2025-09-27,96709,TO-1,,,0
+SYN-B-09,SYN-B,2025-10-24,103376,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-11-05,106327,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-11-07,106755,TO-1,,,0
+SYN-B-09,SYN-B,2025-11-14,108115,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-12-11,113475,unscheduled,,brake pads,0
+SYN-B-09,SYN-B,2025-12-17,114926,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2025-12-24,116863,TO-1,,,0
+SYN-B-09,SYN-B,2026-01-23,120683,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2026-02-03,122656,unscheduled,,door valve,0
+SYN-B-09,SYN-B,2026-02-11,123744,unscheduled,,door valve,0
+SYN-B-09,SYN-B,2026-02-17,125013,unscheduled,,alternator,0
+SYN-B-09,SYN-B,2026-02-21,126025,unscheduled,,V-belt,0
+SYN-B-09,SYN-B,2026-02-25,127085,TO-1,,,0
+SYN-B-09,SYN-B,2026-03-10,130697,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2026-04-10,137246,TO-1,,,0
+SYN-B-09,SYN-B,2026-04-18,139122,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2026-04-19,139354,unscheduled,,brake pads,0
+SYN-B-09,SYN-B,2026-04-30,141921,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2026-05-12,144789,unscheduled,,door valve,0
+SYN-B-09,SYN-B,2026-05-22,146618,unscheduled,,release bearing,0
+SYN-B-09,SYN-B,2026-05-26,147605,TO-1,,,0
+SYN-B-09,SYN-B,2026-06-19,151354,unscheduled,,spring leaf,0
+SYN-B-09,SYN-B,2026-07-15,157242,unscheduled,,V-belt,0
+SYN-B-09,SYN-B,2026-07-18,157781,TO-1,,,0
+SYN-B-10,SYN-B,2024-10-03,8827,TO-1,,,0
+SYN-B-10,SYN-B,2024-10-11,10660,unscheduled,,spring leaf,0
+SYN-B-10,SYN-B,2024-10-11,10660,unscheduled,,alternator,0
+SYN-B-10,SYN-B,2024-11-23,19060,TO-1,,,0
+SYN-B-10,SYN-B,2024-12-04,21127,unscheduled,,release bearing,0
+SYN-B-10,SYN-B,2025-01-15,29112,TO-1,,,0
+SYN-B-10,SYN-B,2025-01-16,29308,unscheduled,,brake pads,0
+SYN-B-10,SYN-B,2025-03-05,39250,TO-1,,,0
+SYN-B-10,SYN-B,2025-04-26,49468,TO-1,,,0
+SYN-B-10,SYN-B,2025-05-10,50215,unscheduled,,spring leaf,0
+SYN-B-10,SYN-B,2025-05-26,53466,unscheduled,,brake pads,0
+SYN-B-10,SYN-B,2025-06-23,59481,TO-1,,,0
+SYN-B-10,SYN-B,2025-07-11,61039,unscheduled,,V-belt,0
+SYN-B-10,SYN-B,2025-08-03,65949,unscheduled,,release bearing,0
+SYN-B-10,SYN-B,2025-08-17,69558,TO-1,,,0
+SYN-B-10,SYN-B,2025-09-07,74135,unscheduled,,spring leaf,0
+SYN-B-10,SYN-B,2025-10-02,79766,TO-1,,,0
+SYN-B-10,SYN-B,2025-10-06,80559,unscheduled,,V-belt,0
+SYN-B-10,SYN-B,2025-10-23,81682,unscheduled,,door valve,0
+SYN-B-10,SYN-B,2025-11-25,86641,unscheduled,,brake pads,0
+SYN-B-10,SYN-B,2025-12-10,89963,TO-1,,,0
+SYN-B-10,SYN-B,2025-12-18,91703,unscheduled,,water pump,0
+SYN-B-10,SYN-B,2026-01-31,100014,TO-1,,,0
+SYN-B-10,SYN-B,2026-03-23,110116,TO-1,,,0
+SYN-B-10,SYN-B,2026-03-28,111222,unscheduled,,spring leaf,0
+SYN-B-10,SYN-B,2026-05-13,120330,TO-1,,,0
+SYN-B-10,SYN-B,2026-05-23,122087,unscheduled,,spring leaf,0
+SYN-B-10,SYN-B,2026-06-27,129048,unscheduled,,release bearing,0
+SYN-B-10,SYN-B,2026-07-04,130410,unscheduled,,spring leaf,0
+SYN-B-10,SYN-B,2026-07-04,130410,TO-1,,,0
+SYN-B-10,SYN-B,2026-07-10,131430,unscheduled,,door valve,0
+SYN-B-10,SYN-B,2026-07-14,131920,unscheduled,,V-belt,0
+SYN-B-11,SYN-B,2024-10-02,8385,TO-1,,,0
+SYN-B-11,SYN-B,2024-10-13,9789,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2024-11-21,14177,unscheduled,,release bearing,0
+SYN-B-11,SYN-B,2024-12-25,18499,TO-1,,,0
+SYN-B-11,SYN-B,2025-01-13,21310,unscheduled,,brake pads,0
+SYN-B-11,SYN-B,2025-02-05,24110,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2025-02-25,26967,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2025-02-25,26967,unscheduled,,V-belt,0
+SYN-B-11,SYN-B,2025-03-12,28473,unscheduled,,alternator,0
+SYN-B-11,SYN-B,2025-03-13,28600,TO-1,,,0
+SYN-B-11,SYN-B,2025-04-12,32567,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2025-05-28,38649,TO-1,,,0
+SYN-B-11,SYN-B,2025-08-18,48696,TO-1,,,0
+SYN-B-11,SYN-B,2025-09-10,51389,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2025-11-01,58191,unscheduled,,door valve,0
+SYN-B-11,SYN-B,2025-11-05,58749,TO-1,,,0
+SYN-B-11,SYN-B,2026-01-13,67399,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2026-01-24,68774,unscheduled,,release bearing,0
+SYN-B-11,SYN-B,2026-01-24,68774,TO-1,,,0
+SYN-B-11,SYN-B,2026-03-09,74248,unscheduled,,door valve,0
+SYN-B-11,SYN-B,2026-04-12,78883,TO-1,,,0
+SYN-B-11,SYN-B,2026-05-22,84188,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2026-06-27,88999,TO-1,,,0
+SYN-B-11,SYN-B,2026-07-19,91721,unscheduled,,spring leaf,0
+SYN-B-11,SYN-B,2026-07-27,92804,unscheduled,,brake pads,0
+SYN-B-12,SYN-B,2024-10-19,1840,TO-1,,,0
+SYN-B-12,SYN-B,2024-10-23,2521,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2024-10-29,3572,unscheduled,,door valve,0
+SYN-B-12,SYN-B,2024-11-17,6864,unscheduled,,alternator,0
+SYN-B-12,SYN-B,2024-11-27,8613,unscheduled,,V-belt,0
+SYN-B-12,SYN-B,2024-12-05,9642,unscheduled,,brake pads,0
+SYN-B-12,SYN-B,2024-12-21,11944,TO-1,,,0
+SYN-B-12,SYN-B,2025-02-24,21951,TO-1,,,0
+SYN-B-12,SYN-B,2025-03-09,23172,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-05-06,32143,unscheduled,,V-belt,0
+SYN-B-12,SYN-B,2025-05-06,32143,TO-1,,,0
+SYN-B-12,SYN-B,2025-05-23,34424,unscheduled,,brake pads,0
+SYN-B-12,SYN-B,2025-06-22,39502,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-07-12,42166,TO-1,,,0
+SYN-B-12,SYN-B,2025-07-31,43520,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-08-12,45465,unscheduled,,water pump,0
+SYN-B-12,SYN-B,2025-09-04,49203,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-09-13,50824,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-09-21,52223,TO-1,,,0
+SYN-B-12,SYN-B,2025-10-06,54560,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-10-16,54560,unscheduled,,brake pads,0
+SYN-B-12,SYN-B,2025-10-28,55914,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2025-11-19,59394,unscheduled,,release bearing,0
+SYN-B-12,SYN-B,2025-12-07,62364,TO-1,,,0
+SYN-B-12,SYN-B,2026-01-19,69428,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2026-02-09,72548,TO-1,,,0
+SYN-B-12,SYN-B,2026-02-18,74194,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2026-03-08,77064,unscheduled,,alternator,0
+SYN-B-12,SYN-B,2026-04-14,82659,TO-1,,,0
+SYN-B-12,SYN-B,2026-05-23,89482,unscheduled,,release bearing,0
+SYN-B-12,SYN-B,2026-06-01,89777,unscheduled,,spring leaf,0
+SYN-B-12,SYN-B,2026-06-19,92781,TO-1,,,0
+SYN-B-12,SYN-B,2026-06-22,93309,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2024-10-13,14013,TO-1,,,0
+SYN-B-13,SYN-B,2024-10-25,15625,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2024-11-01,16634,unscheduled,,door valve,0
+SYN-B-13,SYN-B,2024-11-02,16787,unscheduled,,alternator,0
+SYN-B-13,SYN-B,2024-11-08,17346,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2024-12-07,22007,unscheduled,,V-belt,0
+SYN-B-13,SYN-B,2024-12-08,22193,unscheduled,,release bearing,0
+SYN-B-13,SYN-B,2025-01-01,23765,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-01-04,24114,TO-1,,,0
+SYN-B-13,SYN-B,2025-01-19,24866,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-02-01,26349,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-02-03,26888,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2025-04-05,33923,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-04-09,34030,unscheduled,,V-belt,0
+SYN-B-13,SYN-B,2025-04-10,34123,TO-1,,,0
+SYN-B-13,SYN-B,2025-04-12,34441,unscheduled,,water pump,0
+SYN-B-13,SYN-B,2025-05-06,38258,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-05-17,39571,unscheduled,,door valve,0
+SYN-B-13,SYN-B,2025-06-03,41999,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-06-03,41999,unscheduled,,door valve,0
+SYN-B-13,SYN-B,2025-06-16,44151,TO-1,,,0
+SYN-B-13,SYN-B,2025-06-18,44426,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2025-07-28,50548,unscheduled,,alternator,0
+SYN-B-13,SYN-B,2025-08-16,53054,unscheduled,,release bearing,0
+SYN-B-13,SYN-B,2025-08-17,53221,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-08-23,54201,TO-1,,,0
+SYN-B-13,SYN-B,2025-10-10,61278,unscheduled,,door valve,0
+SYN-B-13,SYN-B,2025-10-17,61451,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-11-04,64022,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2025-11-06,64330,TO-1,,,0
+SYN-B-13,SYN-B,2025-11-15,65558,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-11-20,66067,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-11-24,66458,unscheduled,,door valve,0
+SYN-B-13,SYN-B,2025-12-07,68692,unscheduled,,release bearing,0
+SYN-B-13,SYN-B,2025-12-23,71318,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2025-12-31,72430,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-01-14,74496,TO-1,,,0
+SYN-B-13,SYN-B,2026-01-26,75627,unscheduled,,V-belt,0
+SYN-B-13,SYN-B,2026-01-30,75947,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-01-30,75947,unscheduled,,door valve,0
+SYN-B-13,SYN-B,2026-02-04,76150,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-03-14,81803,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2026-03-24,83089,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-04-02,84624,TO-1,,,0
+SYN-B-13,SYN-B,2026-04-18,86731,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-05-25,91866,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-06-03,93468,unscheduled,,spring leaf,0
+SYN-B-13,SYN-B,2026-06-04,93625,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2026-06-11,94909,TO-1,,,0
+SYN-B-13,SYN-B,2026-06-15,95037,unscheduled,,alternator,0
+SYN-B-13,SYN-B,2026-07-10,98816,unscheduled,,release bearing,0
+SYN-B-13,SYN-B,2026-07-10,98816,unscheduled,,brake pads,0
+SYN-B-13,SYN-B,2026-07-27,100841,unscheduled,,V-belt,0
+SYN-B-14,SYN-B,2024-09-03,9808,TO-1,,,0
+SYN-B-14,SYN-B,2024-09-22,11361,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2024-11-25,19814,TO-1,,,0
+SYN-B-14,SYN-B,2024-12-13,22269,unscheduled,,water pump,0
+SYN-B-14,SYN-B,2025-01-01,23484,unscheduled,,door valve,0
+SYN-B-14,SYN-B,2025-01-21,26422,unscheduled,,brake pads,0
+SYN-B-14,SYN-B,2025-02-13,29444,unscheduled,,alternator,0
+SYN-B-14,SYN-B,2025-02-17,29864,TO-1,,,0
+SYN-B-14,SYN-B,2025-02-22,30191,unscheduled,,V-belt,0
+SYN-B-14,SYN-B,2025-03-20,33687,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2025-04-04,35697,unscheduled,,release bearing,0
+SYN-B-14,SYN-B,2025-04-14,37051,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2025-05-08,39947,TO-1,,,0
+SYN-B-14,SYN-B,2025-06-11,44410,unscheduled,,door valve,0
+SYN-B-14,SYN-B,2025-07-23,49961,TO-1,,,0
+SYN-B-14,SYN-B,2025-09-04,55935,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2025-10-01,60005,TO-1,,,0
+SYN-B-14,SYN-B,2025-12-14,70116,TO-1,,,0
+SYN-B-14,SYN-B,2025-12-18,70856,unscheduled,,brake pads,0
+SYN-B-14,SYN-B,2026-01-08,73583,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2026-01-20,75545,unscheduled,,release bearing,0
+SYN-B-14,SYN-B,2026-02-25,80120,TO-1,,,0
+SYN-B-14,SYN-B,2026-03-18,82925,unscheduled,,door valve,0
+SYN-B-14,SYN-B,2026-04-24,88232,unscheduled,,brake pads,0
+SYN-B-14,SYN-B,2026-05-06,89639,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2026-05-09,90124,TO-1,,,0
+SYN-B-14,SYN-B,2026-05-28,92163,unscheduled,,spring leaf,0
+SYN-B-14,SYN-B,2026-06-07,93679,unscheduled,,V-belt,0
+SYN-B-14,SYN-B,2026-07-26,100285,TO-1,,,0
+SYN-B-15,SYN-B,2024-10-09,18246,TO-1,,,0
+SYN-B-15,SYN-B,2024-11-08,23343,unscheduled,,V-belt,0
+SYN-B-15,SYN-B,2024-12-06,28252,TO-1,,,0
+SYN-B-15,SYN-B,2025-02-04,38370,TO-1,,,0
+SYN-B-15,SYN-B,2025-03-02,40056,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2025-03-05,40603,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2025-03-25,42370,unscheduled,,release bearing,0
+SYN-B-15,SYN-B,2025-03-26,42599,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2025-04-29,48499,TO-1,,,0
+SYN-B-15,SYN-B,2025-06-23,57794,unscheduled,,release bearing,0
+SYN-B-15,SYN-B,2025-06-27,58576,TO-1,,,0
+SYN-B-15,SYN-B,2025-08-05,64010,unscheduled,,brake pads,0
+SYN-B-15,SYN-B,2025-08-11,65026,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2025-09-06,66466,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2025-09-19,68654,TO-1,,,0
+SYN-B-15,SYN-B,2025-11-15,78690,TO-1,,,0
+SYN-B-15,SYN-B,2025-11-25,80138,unscheduled,,alternator,0
+SYN-B-15,SYN-B,2026-01-16,88796,TO-1,,,0
+SYN-B-15,SYN-B,2026-01-17,89040,unscheduled,,V-belt,0
+SYN-B-15,SYN-B,2026-01-30,89509,unscheduled,,water pump,0
+SYN-B-15,SYN-B,2026-02-19,92192,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2026-03-04,93276,unscheduled,,brake pads,0
+SYN-B-15,SYN-B,2026-03-25,96514,unscheduled,,door valve,0
+SYN-B-15,SYN-B,2026-04-09,98944,TO-1,,,0
+SYN-B-15,SYN-B,2026-05-01,102167,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2026-05-15,104136,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2026-05-18,104535,unscheduled,,spring leaf,0
+SYN-B-15,SYN-B,2026-06-13,108976,TO-1,,,0
+SYN-B-15,SYN-B,2026-07-06,113315,unscheduled,,brake pads,0
+SYN-B-16,SYN-B,2024-09-30,4683,TO-1,,,0
+SYN-B-16,SYN-B,2024-10-15,7050,unscheduled,,door valve,0
+SYN-B-16,SYN-B,2024-11-17,12352,unscheduled,,door valve,0
+SYN-B-16,SYN-B,2024-11-25,13631,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2024-12-02,14841,TO-1,,,0
+SYN-B-16,SYN-B,2025-01-11,20502,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-01-31,23190,unscheduled,,brake pads,0
+SYN-B-16,SYN-B,2025-02-18,24279,unscheduled,,water pump,0
+SYN-B-16,SYN-B,2025-02-22,24857,TO-1,,,0
+SYN-B-16,SYN-B,2025-03-01,25559,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-03-03,26006,unscheduled,,door valve,0
+SYN-B-16,SYN-B,2025-03-16,26555,unscheduled,,release bearing,0
+SYN-B-16,SYN-B,2025-03-21,27283,unscheduled,,alternator,0
+SYN-B-16,SYN-B,2025-05-04,33163,unscheduled,,V-belt,0
+SYN-B-16,SYN-B,2025-05-09,33725,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-05-16,34877,unscheduled,,alternator,0
+SYN-B-16,SYN-B,2025-05-16,34877,TO-1,,,0
+SYN-B-16,SYN-B,2025-06-07,36998,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-06-26,39394,unscheduled,,door valve,0
+SYN-B-16,SYN-B,2025-07-14,41675,unscheduled,,release bearing,0
+SYN-B-16,SYN-B,2025-07-28,43006,unscheduled,,brake pads,0
+SYN-B-16,SYN-B,2025-08-08,44979,TO-1,,,0
+SYN-B-16,SYN-B,2025-09-01,48742,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-09-23,51851,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-10-07,53296,unscheduled,,door valve,0
+SYN-B-16,SYN-B,2025-10-14,54518,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2025-10-17,55092,TO-1,,,0
+SYN-B-16,SYN-B,2025-10-19,55318,unscheduled,,brake pads,0
+SYN-B-16,SYN-B,2025-11-23,59638,unscheduled,,release bearing,0
+SYN-B-16,SYN-B,2025-12-29,65151,TO-1,,,0
+SYN-B-16,SYN-B,2026-02-09,71020,unscheduled,,spring leaf,0
+SYN-B-16,SYN-B,2026-02-28,73308,unscheduled,,brake pads,0
+SYN-B-16,SYN-B,2026-03-11,75307,TO-1,,,0
+SYN-B-16,SYN-B,2026-03-25,77406,unscheduled,,V-belt,0
+SYN-B-16,SYN-B,2026-04-12,79644,unscheduled,,brake pads,0
+SYN-B-16,SYN-B,2026-04-19,80174,unscheduled,,alternator,0
+SYN-B-16,SYN-B,2026-05-30,85414,TO-1,,,0
+SYN-B-16,SYN-B,2026-06-21,86985,unscheduled,,release bearing,0
+SYN-B-16,SYN-B,2026-07-06,89135,unscheduled,,brake pads,0
+SYN-B-17,SYN-B,2024-10-01,7255,TO-1,,,0
+SYN-B-17,SYN-B,2024-10-23,10062,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2024-11-13,12743,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2024-11-15,12887,unscheduled,,door valve,0
+SYN-B-17,SYN-B,2024-12-17,16826,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2024-12-21,17328,TO-1,,,0
+SYN-B-17,SYN-B,2025-01-13,19841,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2025-01-27,21253,unscheduled,,water pump,0
+SYN-B-17,SYN-B,2025-03-10,26752,unscheduled,,brake pads,0
+SYN-B-17,SYN-B,2025-03-11,26927,unscheduled,,release bearing,0
+SYN-B-17,SYN-B,2025-03-15,27380,TO-1,,,0
+SYN-B-17,SYN-B,2025-03-22,28157,unscheduled,,door valve,0
+SYN-B-17,SYN-B,2025-03-29,29182,unscheduled,,alternator,0
+SYN-B-17,SYN-B,2025-04-12,29611,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2025-04-30,32298,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2025-06-05,37437,TO-1,,,0
+SYN-B-17,SYN-B,2025-07-04,41293,unscheduled,,V-belt,0
+SYN-B-17,SYN-B,2025-07-05,41443,unscheduled,,release bearing,0
+SYN-B-17,SYN-B,2025-07-31,44874,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2025-08-12,46459,unscheduled,,brake pads,0
+SYN-B-17,SYN-B,2025-08-13,46636,unscheduled,,water pump,0
+SYN-B-17,SYN-B,2025-08-21,47497,TO-1,,,0
+SYN-B-17,SYN-B,2025-08-24,47834,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2025-09-26,52561,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2025-11-04,57509,TO-1,,,0
+SYN-B-17,SYN-B,2026-01-03,65196,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2026-01-19,67535,TO-1,,,0
+SYN-B-17,SYN-B,2026-01-29,69130,unscheduled,,brake pads,0
+SYN-B-17,SYN-B,2026-02-28,71530,unscheduled,,release bearing,0
+SYN-B-17,SYN-B,2026-03-09,72559,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2026-04-09,76521,unscheduled,,alternator,0
+SYN-B-17,SYN-B,2026-04-16,77638,TO-1,,,0
+SYN-B-17,SYN-B,2026-04-17,77804,unscheduled,,release bearing,0
+SYN-B-17,SYN-B,2026-05-07,80046,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2026-06-03,83762,unscheduled,,spring leaf,0
+SYN-B-17,SYN-B,2026-06-04,83863,unscheduled,,V-belt,0
+SYN-B-17,SYN-B,2026-07-02,87168,unscheduled,,brake pads,0
+SYN-B-17,SYN-B,2026-07-06,87771,TO-1,,,0
+SYN-B-18,SYN-B,2024-10-29,1958,TO-1,,,0
+SYN-B-18,SYN-B,2024-10-30,2124,unscheduled,,alternator,0
+SYN-B-18,SYN-B,2024-11-21,5190,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2024-12-06,6526,unscheduled,,release bearing,0
+SYN-B-18,SYN-B,2024-12-16,7372,unscheduled,,brake pads,0
+SYN-B-18,SYN-B,2025-01-13,11126,unscheduled,,water pump,0
+SYN-B-18,SYN-B,2025-01-21,12185,TO-1,,,0
+SYN-B-18,SYN-B,2025-02-23,15521,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2025-03-13,17558,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2025-04-21,22136,unscheduled,,release bearing,0
+SYN-B-18,SYN-B,2025-05-05,22136,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2025-05-06,22275,TO-1,,,0
+SYN-B-18,SYN-B,2025-05-27,24838,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2025-07-28,32330,TO-1,,,0
+SYN-B-18,SYN-B,2025-07-30,32517,unscheduled,,release bearing,0
+SYN-B-18,SYN-B,2025-07-30,32517,unscheduled,,V-belt,0
+SYN-B-18,SYN-B,2025-10-18,42402,TO-1,,,0
+SYN-B-18,SYN-B,2025-12-03,48389,unscheduled,,alternator,0
+SYN-B-18,SYN-B,2025-12-12,49423,unscheduled,,release bearing,0
+SYN-B-18,SYN-B,2025-12-14,49611,unscheduled,,brake pads,0
+SYN-B-18,SYN-B,2026-01-07,52485,TO-1,,,0
+SYN-B-18,SYN-B,2026-01-09,52777,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2026-01-30,55540,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2026-02-09,56055,unscheduled,,door valve,0
+SYN-B-18,SYN-B,2026-03-30,61766,unscheduled,,door valve,0
+SYN-B-18,SYN-B,2026-04-05,62613,TO-1,,,0
+SYN-B-18,SYN-B,2026-04-10,63265,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2026-05-01,64256,unscheduled,,release bearing,0
+SYN-B-18,SYN-B,2026-05-08,64624,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2026-05-12,65013,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2026-06-02,66559,unscheduled,,brake pads,0
+SYN-B-18,SYN-B,2026-06-15,67422,unscheduled,,spring leaf,0
+SYN-B-18,SYN-B,2026-07-29,71659,unscheduled,,water pump,0
+SYN-B-19,SYN-B,2024-09-20,19494,TO-1,,,0
+SYN-B-19,SYN-B,2024-09-30,20868,unscheduled,,door valve,0
+SYN-B-19,SYN-B,2024-10-04,21054,unscheduled,,release bearing,0
+SYN-B-19,SYN-B,2024-10-11,21248,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2024-11-20,27820,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2024-11-27,29198,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2024-11-28,29415,unscheduled,,alternator,0
+SYN-B-19,SYN-B,2024-11-29,29569,TO-1,,,0
+SYN-B-19,SYN-B,2024-12-12,31088,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-01-09,35238,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2025-01-16,36604,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-02-03,38733,unscheduled,,water pump,0
+SYN-B-19,SYN-B,2025-02-09,39679,TO-1,,,0
+SYN-B-19,SYN-B,2025-02-19,41414,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-02-25,42541,unscheduled,,door valve,0
+SYN-B-19,SYN-B,2025-03-17,45421,unscheduled,,alternator,0
+SYN-B-19,SYN-B,2025-03-29,46990,unscheduled,,door valve,0
+SYN-B-19,SYN-B,2025-04-02,47587,unscheduled,,door valve,0
+SYN-B-19,SYN-B,2025-04-14,49218,unscheduled,,V-belt,0
+SYN-B-19,SYN-B,2025-04-19,49695,TO-1,,,0
+SYN-B-19,SYN-B,2025-04-30,51161,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-06-03,56738,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-06-06,57342,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2025-06-22,59794,TO-1,,,0
+SYN-B-19,SYN-B,2025-07-02,60432,unscheduled,,water pump,0
+SYN-B-19,SYN-B,2025-07-06,60550,unscheduled,,release bearing,0
+SYN-B-19,SYN-B,2025-08-28,67944,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-09-04,69028,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-09-05,69196,unscheduled,,V-belt,0
+SYN-B-19,SYN-B,2025-09-09,69858,TO-1,,,0
+SYN-B-19,SYN-B,2025-10-19,75605,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2025-10-26,76777,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-11-02,77803,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2025-11-16,79987,TO-1,,,0
+SYN-B-19,SYN-B,2025-11-18,80379,unscheduled,,V-belt,0
+SYN-B-19,SYN-B,2025-12-30,86478,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2026-01-23,90165,TO-1,,,0
+SYN-B-19,SYN-B,2026-02-01,91595,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-02-08,92260,unscheduled,,V-belt,0
+SYN-B-19,SYN-B,2026-02-27,95035,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-03-07,96089,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-04-03,100291,TO-1,,,0
+SYN-B-19,SYN-B,2026-04-05,100766,unscheduled,,V-belt,0
+SYN-B-19,SYN-B,2026-04-16,102016,unscheduled,,brake pads,0
+SYN-B-19,SYN-B,2026-04-30,103404,unscheduled,,alternator,0
+SYN-B-19,SYN-B,2026-05-18,105990,unscheduled,,door valve,0
+SYN-B-19,SYN-B,2026-05-21,106626,unscheduled,,V-belt,0
+SYN-B-19,SYN-B,2026-05-26,107480,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-06-06,109040,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-06-16,110393,TO-1,,,0
+SYN-B-19,SYN-B,2026-06-21,111250,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-07-02,112815,unscheduled,,release bearing,0
+SYN-B-19,SYN-B,2026-07-14,114574,unscheduled,,spring leaf,0
+SYN-B-19,SYN-B,2026-07-19,115303,unscheduled,,spring leaf,0
